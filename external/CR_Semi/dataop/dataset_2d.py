@@ -81,6 +81,12 @@ class FollicleDataset2D(Dataset):
         image = Image.open(image_path).convert("L")
         mask = Image.open(label_path).convert("L")
 
+        if image.size != mask.size:
+            raise ValueError(
+                f"Image and mask size mismatch for {case_id}: "
+                f"{image.size} != {mask.size}"
+            )
+
         image, mask = resize_and_pad(
             image,
             mask,

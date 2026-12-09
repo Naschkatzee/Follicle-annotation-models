@@ -115,7 +115,7 @@ def process_image(image_path: Path, output_dir: Path):
     Image.fromarray(binary * 255).save(mask_path)
 
     # Connected components
-    num_labels, labels, stats, centroids = cv2.connectedComponentsWithStats(
+    num_labels, _, stats, _ = cv2.connectedComponentsWithStats(
         binary,
         connectivity=8,
     )
