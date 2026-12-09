@@ -4,7 +4,7 @@ python -m trainer.trainer_CRSemi_2D
 """
 
 from pathlib import Path
-
+import os
 import torch
 import torch.nn.functional as F
 from torch.utils.data import DataLoader, random_split
@@ -15,6 +15,12 @@ from models.asym_backbone_2D import asym_model_2D
 from models.Rend_CRSemi_2D import PointRend, PointHead
 from utils.sampling_point2 import point_sample
 
+PROJECT_ROOT = Path(
+    os.environ.get(
+        "FOLLICLE_PROJECT_ROOT",
+        "/content/drive/MyDrive/biomedparse_project"
+    )
+)
 
 def dice_score_from_logits(logits, target, eps=1e-6):
     pred = torch.argmax(logits, dim=1)

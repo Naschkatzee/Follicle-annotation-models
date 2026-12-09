@@ -3,7 +3,7 @@ start from cd external\CR_Semi
 python -m trainer.trainer_CRSemi_2D
 !python -m trainer.trainer_CRSemi_2D_sameSplit
 """
-
+import os
 from pathlib import Path
 
 import torch
@@ -16,11 +16,16 @@ from models.Rend_CRSemi_2D import PointRend, PointHead
 from utils.sampling_point2 import point_sample
 
 import json
-
 from torch.utils.data import DataLoader, Subset
 
 import csv
 
+PROJECT_ROOT = Path(
+    os.environ.get(
+        "FOLLICLE_PROJECT_ROOT",
+        "/content/drive/MyDrive/biomedparse_project"
+    )
+)
 
 def dice_score_from_logits(logits, target, eps=1e-6):
     pred = torch.argmax(logits, dim=1)
@@ -66,18 +71,41 @@ def train():
 
     print("Device:", device)
 
-    images_dir = Path(
-        "/content/drive/MyDrive/biomedparse_project/nnunet_raw/Dataset001_Follicles/imagesTr"
+    dataset_root = (
+        PROJECT_ROOT
+        / "nnunet_raw"
+        / "Dataset001_Follicles"
     )
 
-    labels_dir = Path(
-        "/content/drive/MyDrive/biomedparse_project/nnunet_raw/Dataset001_Follicles/labelsTr"
-    )
-    
+    images_dir = dataset_root / "imagesTr"
+    labels_dir = dataset_root / "labelsTr"
 
-    output_dir = Path(
-        "/content/drive/MyDrive/biomedparse_project/crsemi_2d_fold0_final"
+    split_path = (
+        PROJECT_ROOT
+        / "nnunet_preprocessed"
+        / "Dataset001_Follicles"
+        / "splits_final.json"
     )
+
+    output_dir = PROJECT_ROOT / "crsemi_2d_fold0_final"
+
+    required_paths = {
+    "images_dir": images_dir,
+    "labels_dir": labels_dir,
+    "split_path": split_path,
+}
+
+    for name, path in required_paths.items():
+        if not path.exists():
+            raise FileNotFoundError(
+                f"{name} not found: {path}"
+            )
+
+    print("Project root:", PROJECT_ROOT)
+    print("Images:", images_dir)
+    print("Labels:", labels_dir)
+    print("Split file:", split_path)
+    print("Output directory:", output_dir)
 
     output_dir.mkdir(
         parents=True,
@@ -88,10 +116,6 @@ def train():
         images_dir=images_dir,
         labels_dir=labels_dir
     )
-
-    split_path = Path(
-    "/content/drive/MyDrive/biomedparse_project/nnunet_preprocessed/Dataset001_Follicles/splits_final.json"
-)
 
     with open(split_path, "r") as f:
         splits = json.load(f)
