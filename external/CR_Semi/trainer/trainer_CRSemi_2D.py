@@ -15,10 +15,19 @@ from models.asym_backbone_2D import asym_model_2D
 from models.Rend_CRSemi_2D import PointRend, PointHead
 from utils.sampling_point2 import point_sample
 
-PROJECT_ROOT = Path(
+REPO_ROOT = Path(__file__).resolve().parents[3]
+
+DATASET_ROOT = Path(
     os.environ.get(
-        "FOLLICLE_PROJECT_ROOT",
-        "/content/drive/MyDrive/biomedparse_project"
+        "FOLLICLE_DATASET_ROOT",
+        REPO_ROOT / "nnunet_data" / "Dataset001_Follicles"
+    )
+)
+
+OUTPUT_DIR = Path(
+    os.environ.get(
+        "FOLLICLE_OUTPUT_DIR",
+        REPO_ROOT / "results" / "crsemi_2d_300epochs"
     )
 )
 
@@ -66,18 +75,20 @@ def train():
 
     print("Device:", device)
 
-    images_dir = Path(
-        r"D:\Uni_Bamberg\8_Semester\Bachelor thesis\Annotating Borna dataset\follicle-annotation-models\nnunet_data\Dataset001_Follicles\imagesTr"
-    )
+    images_dir = DATASET_ROOT / "imagesTr"
+    labels_dir = DATASET_ROOT / "labelsTr"
+    output_dir = OUTPUT_DIR
 
-    labels_dir = Path(
-        r"D:\Uni_Bamberg\8_Semester\Bachelor thesis\Annotating Borna dataset\follicle-annotation-models\nnunet_data\Dataset001_Follicles\labelsTr"
-    )
-    
+    if not images_dir.exists():
+        raise FileNotFoundError(f"Images directory not found: {images_dir}")
 
-    output_dir = Path(
-    "/content/drive/MyDrive/biomedparse_project/crsemi_2d_300epochs"
-    )
+    if not labels_dir.exists():
+        raise FileNotFoundError(f"Labels directory not found: {labels_dir}")
+
+    print("Repo root:", REPO_ROOT)
+    print("Images:", images_dir)
+    print("Labels:", labels_dir)
+    print("Output directory:", output_dir)
 
     output_dir.mkdir(
         parents=True,

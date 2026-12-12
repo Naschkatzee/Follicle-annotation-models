@@ -4,10 +4,31 @@ python external\CR_Semi\test_dataset_2d.py
 """
 
 from dataop.dataset_2d import FollicleDataset2D
+from pathlib import Path
 
-images_dir = r"D:\Uni_Bamberg\8_Semester\Bachelor thesis\Annotating Borna dataset\follicle-annotation-models\nnunet_data\Dataset001_Follicles\imagesTr"
+REPO_ROOT = Path(__file__).resolve().parents[2]
 
-labels_dir = r"D:\Uni_Bamberg\8_Semester\Bachelor thesis\Annotating Borna dataset\follicle-annotation-models\nnunet_data\Dataset001_Follicles\labelsTr"
+DATASET_ROOT = (
+    REPO_ROOT
+    / "nnunet_data"
+    / "Dataset001_Follicles"
+)
+
+images_dir = DATASET_ROOT / "imagesTr"
+labels_dir = DATASET_ROOT / "labelsTr"
+
+if not images_dir.exists():
+    raise FileNotFoundError(
+        f"Images directory not found: {images_dir}"
+    )
+
+if not labels_dir.exists():
+    raise FileNotFoundError(
+        f"Labels directory not found: {labels_dir}"
+    )
+
+print("Images directory:", images_dir)
+print("Labels directory:", labels_dir)
 
 dataset = FollicleDataset2D(
     images_dir=images_dir,

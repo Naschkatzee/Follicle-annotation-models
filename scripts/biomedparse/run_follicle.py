@@ -5,9 +5,21 @@ from pathlib import Path
 
 os.environ["MPLBACKEND"] = "Agg"
 
-BIOMEDPARSE_DIR = Path("/content/BiomedParse")
+BIOMEDPARSE_DIR = Path(
+    os.environ.get(
+        "BIOMEDPARSE_DIR",
+        "/content/BiomedParse",
+    )
+)
+
+if not BIOMEDPARSE_DIR.exists():
+    raise FileNotFoundError(
+        f"BiomedParse repository not found: {BIOMEDPARSE_DIR}"
+    )
+
 sys.path.insert(0, str(BIOMEDPARSE_DIR))
 os.chdir(BIOMEDPARSE_DIR)
+
 
 import cv2
 import numpy as np
@@ -26,10 +38,28 @@ from inference_utils.inference import interactive_infer_image
 # Paths
 # --------------------------------------------------
 
-BASE = Path("/content/drive/MyDrive/biomedparse_project")
+IMAGE_ROOT = Path(
+    os.environ.get(
+        "FOLLICLE_SOURCE_IMAGES",
+        "/content/drive/MyDrive/biomedparse_project/images",
+    )
+)
 
-IMAGE_ROOT = BASE / "images"
-OUTPUT_ROOT = BASE / "outputs"
+OUTPUT_ROOT = Path(
+    os.environ.get(
+        "FOLLICLE_BIOMEDPARSE_OUTPUTS",
+        "/content/drive/MyDrive/biomedparse_project/outputs",
+    )
+)
+
+if not IMAGE_ROOT.exists():
+    raise FileNotFoundError(
+        f"Source image directory not found: {IMAGE_ROOT}"
+    )
+
+print("BiomedParse repository:", BIOMEDPARSE_DIR)
+print("Source images:", IMAGE_ROOT)
+print("Output directory:", OUTPUT_ROOT)
 
 CATEGORIES = [
     "PCO",

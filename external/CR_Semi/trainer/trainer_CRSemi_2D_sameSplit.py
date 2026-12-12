@@ -20,10 +20,26 @@ from torch.utils.data import DataLoader, Subset
 
 import csv
 
-PROJECT_ROOT = Path(
+REPO_ROOT = Path(__file__).resolve().parents[3]
+
+DATASET_ROOT = Path(
     os.environ.get(
-        "FOLLICLE_PROJECT_ROOT",
-        "/content/drive/MyDrive/biomedparse_project"
+        "FOLLICLE_DATASET_ROOT",
+        REPO_ROOT / "nnunet_data" / "Dataset001_Follicles"
+    )
+)
+
+SPLIT_PATH = Path(
+    os.environ.get(
+        "FOLLICLE_SPLIT_PATH",
+        DATASET_ROOT / "splits_final.json"
+    )
+)
+
+OUTPUT_DIR = Path(
+    os.environ.get(
+        "FOLLICLE_OUTPUT_DIR",
+        DATASET_ROOT.parent.parent / "results" / "crsemi_2d_fold0_final"
     )
 )
 
@@ -71,23 +87,11 @@ def train():
 
     print("Device:", device)
 
-    dataset_root = (
-        PROJECT_ROOT
-        / "nnunet_raw"
-        / "Dataset001_Follicles"
-    )
+    images_dir = DATASET_ROOT / "imagesTr"
+    labels_dir = DATASET_ROOT / "labelsTr"
 
-    images_dir = dataset_root / "imagesTr"
-    labels_dir = dataset_root / "labelsTr"
-
-    split_path = (
-        PROJECT_ROOT
-        / "nnunet_preprocessed"
-        / "Dataset001_Follicles"
-        / "splits_final.json"
-    )
-
-    output_dir = PROJECT_ROOT / "crsemi_2d_fold0_final"
+    split_path = SPLIT_PATH
+    output_dir = OUTPUT_DIR
 
     required_paths = {
     "images_dir": images_dir,
@@ -101,7 +105,7 @@ def train():
                 f"{name} not found: {path}"
             )
 
-    print("Project root:", PROJECT_ROOT)
+    print("Repo root:", REPO_ROOT)
     print("Images:", images_dir)
     print("Labels:", labels_dir)
     print("Split file:", split_path)

@@ -12,9 +12,21 @@ from pathlib import Path
 from PIL import Image
 from collections import Counter
 
-images_dir = Path(
-    r"D:\Uni_Bamberg\8_Semester\Bachelor thesis\Annotating Borna dataset\follicle-annotation-models\nnunet_data\Dataset001_Follicles\imagesTr"
+REPO_ROOT = Path(__file__).resolve().parents[2]
+
+images_dir = (
+    REPO_ROOT
+    / "nnunet_data"
+    / "Dataset001_Follicles"
+    / "imagesTr"
 )
+
+if not images_dir.exists():
+    raise FileNotFoundError(
+        f"Images directory not found: {images_dir}"
+    )
+
+print("Images directory:", images_dir)
 
 sizes = []
 

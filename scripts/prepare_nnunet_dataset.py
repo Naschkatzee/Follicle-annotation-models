@@ -2,11 +2,18 @@
 Prepare a 2D nnU-Net v2 dataset from BiomedParse pseudo-labels.
 
 Input:
-    /content/drive/MyDrive/biomedparse_project/images/
-    /content/drive/MyDrive/biomedparse_project/outputs/
+    Source ovarian ultrasound images.
+    BiomedParse output masks.
+
+The input locations can be configured with:
+    FOLLICLE_SOURCE_IMAGES
+    FOLLICLE_BIOMEDPARSE_OUTPUTS
 
 Output:
-    /content/drive/MyDrive/biomedparse_project/nnunet_raw/Dataset001_Follicles/
+    nnunet_data/Dataset001_Follicles/
+
+The output location can be overridden with:
+    FOLLICLE_NNUNET_DATASET_ROOT
 
 Images are converted to grayscale PNG.
 Masks are converted to binary labels:
@@ -16,6 +23,7 @@ Masks are converted to binary labels:
 These are pseudo-labels / weak labels, not expert ground truth.
 """
 
+import os
 from pathlib import Path
 import csv
 import json
@@ -24,11 +32,29 @@ import re
 import numpy as np
 from PIL import Image
 
-BASE = Path("/content/drive/MyDrive/biomedparse_project")
-IMAGE_ROOT = BASE / "images"
-MASK_ROOT = BASE / "outputs"
+REPO_ROOT = Path(__file__).resolve().parents[1]
 
-DATASET_DIR = BASE / "nnunet_raw" / "Dataset001_Follicles"
+IMAGE_ROOT = Path(
+    os.environ.get(
+        "FOLLICLE_SOURCE_IMAGES",
+        REPO_ROOT / "images"
+    )
+)
+
+MASK_ROOT = Path(
+    os.environ.get(
+        "FOLLICLE_BIOMEDPARSE_OUTPUTS",
+        REPO_ROOT / "data" / "biomedparse_outputs"
+    )
+)
+
+DATASET_DIR = Path(
+    os.environ.get(
+        "FOLLICLE_NNUNET_DATASET_ROOT",
+        REPO_ROOT / "nnunet_data" / "Dataset001_Follicles"
+    )
+)
+
 IMAGES_TR = DATASET_DIR / "imagesTr"
 LABELS_TR = DATASET_DIR / "labelsTr"
 
@@ -63,6 +89,26 @@ def find_images(folder: Path):
         key=natural_key,
     )
 
+if not IMAGE_ROOT.exists():
+    raise FileNotFoundError(
+        f"Source image directory not found: {IMAGE_ROOT}"
+    )
+
+if not MASK_ROOT.exists():
+    raise FileNotFoundError(
+        f"BiomedParse output directory not found: {MASK_ROOT}"
+    )
+
+print("Repository root:", REPO_ROOT)
+print("Source images:", IMAGE_ROOT)
+print("BiomedParse outputs:", MASK_ROOT)
+print("nnU-Net dataset output:", DATASET_DIR)
+
+if DATASET_DIR.exists() and any(DATASET_DIR.iterdir()):
+    raise FileExistsError(
+        f"Output dataset directory is not empty: {DATASET_DIR}\n"
+        "Choose a different output directory or remove the existing dataset first."
+    )
 
 IMAGES_TR.mkdir(parents=True, exist_ok=True)
 LABELS_TR.mkdir(parents=True, exist_ok=True)

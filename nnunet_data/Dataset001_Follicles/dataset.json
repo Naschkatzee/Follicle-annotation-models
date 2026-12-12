@@ -1,0 +1,11 @@
+{
+  "channel_names": {
+    "0": "ultrasound"
+  },
+  "labels": {
+    "background": 0,
+    "follicle": 1
+  },
+  "numTraining": 301,
+  "file_ending": ".png"
+}
