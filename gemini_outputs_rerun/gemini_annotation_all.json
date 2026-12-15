@@ -1,0 +1,9070 @@
+{
+  "Dominant_Follicle_1.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          210,
+          180,
+          345,
+          342
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          372,
+          286,
+          414,
+          374
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          330,
+          268,
+          379,
+          372
+        ],
+        "confidence": "medium"
+      }
+    ]
+  },
+  "Dominant_Follicle_10.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          186,
+          289,
+          342,
+          434
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_100.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          193,
+          629,
+          252,
+          696
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          201,
+          383,
+          447,
+          686
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_101.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          185,
+          342,
+          322,
+          551
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_102.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          217,
+          508,
+          371,
+          664
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_103.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          292,
+          529,
+          377,
+          642
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_104.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          198,
+          417,
+          307,
+          521
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          140,
+          290,
+          246,
+          434
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          247,
+          345,
+          296,
+          421
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          149,
+          532,
+          230,
+          638
+        ],
+        "confidence": "low"
+      }
+    ]
+  },
+  "Dominant_Follicle_105.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          256,
+          487,
+          499,
+          741
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          438,
+          458,
+          561,
+          606
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          383,
+          743,
+          485,
+          857
+        ],
+        "confidence": "medium"
+      }
+    ]
+  },
+  "Dominant_Follicle_106.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          232,
+          342,
+          472,
+          606
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_107.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          232,
+          285,
+          412,
+          451
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          223,
+          477,
+          252,
+          571
+        ],
+        "confidence": "medium"
+      }
+    ]
+  },
+  "Dominant_Follicle_108.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          231,
+          155,
+          542,
+          426
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_109.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          258,
+          508,
+          479,
+          778
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_11.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          178,
+          642,
+          335,
+          831
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          126,
+          804,
+          252,
+          936
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          188,
+          517,
+          396,
+          689
+        ],
+        "confidence": "medium"
+      }
+    ]
+  },
+  "Dominant_Follicle_110.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          188,
+          172,
+          307,
+          368
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          308,
+          176,
+          363,
+          274
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_111.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          268,
+          345,
+          499,
+          551
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_112.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          231,
+          64,
+          456,
+          293
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_113.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          297,
+          418,
+          500,
+          642
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          435,
+          457,
+          479,
+          505
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_114.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          188,
+          423,
+          383,
+          646
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_115.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          188,
+          321,
+          350,
+          483
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          168,
+          55,
+          309,
+          187
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          140,
+          563,
+          266,
+          735
+        ],
+        "confidence": "medium"
+      }
+    ]
+  },
+  "Dominant_Follicle_116.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          210,
+          96,
+          472,
+          363
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          250,
+          416,
+          345,
+          642
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          256,
+          649,
+          322,
+          805
+        ],
+        "confidence": "medium"
+      }
+    ]
+  },
+  "Dominant_Follicle_117.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          308,
+          264,
+          542,
+          479
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_118.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          201,
+          517,
+          283,
+          608
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          277,
+          452,
+          335,
+          545
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          188,
+          622,
+          230,
+          680
+        ],
+        "confidence": "low"
+      },
+      {
+        "box_2d": [
+          178,
+          663,
+          201,
+          715
+        ],
+        "confidence": "low"
+      },
+      {
+        "box_2d": [
+          447,
+          137,
+          514,
+          258
+        ],
+        "confidence": "low"
+      }
+    ]
+  },
+  "Dominant_Follicle_119.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          211,
+          425,
+          342,
+          506
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_12.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          299,
+          256,
+          472,
+          460
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          202,
+          138,
+          363,
+          344
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          387,
+          229,
+          506,
+          485
+        ],
+        "confidence": "medium"
+      }
+    ]
+  },
+  "Dominant_Follicle_120.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          215,
+          269,
+          355,
+          439
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_121.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          233,
+          229,
+          418,
+          508
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_122.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          136,
+          381,
+          269,
+          532
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_123.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          210,
+          228,
+          297,
+          342
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          256,
+          242,
+          485,
+          506
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_124.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          308,
+          617,
+          452,
+          771
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          292,
+          729,
+          415,
+          849
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          217,
+          606,
+          313,
+          715
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          233,
+          508,
+          315,
+          598
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          235,
+          333,
+          281,
+          400
+        ],
+        "confidence": "low"
+      }
+    ]
+  },
+  "Dominant_Follicle_125.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          268,
+          292,
+          455,
+          508
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          505,
+          436,
+          617,
+          589
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          432,
+          405,
+          513,
+          521
+        ],
+        "confidence": "medium"
+      }
+    ]
+  },
+  "Dominant_Follicle_126.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          433,
+          508,
+          646,
+          695
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_127.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          202,
+          140,
+          488,
+          363
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_128.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          218,
+          225,
+          345,
+          358
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          361,
+          286,
+          425,
+          342
+        ],
+        "confidence": "medium"
+      }
+    ]
+  },
+  "Dominant_Follicle_129.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          278,
+          350,
+          396,
+          514
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          584,
+          348,
+          678,
+          497
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          378,
+          527,
+          442,
+          608
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          464,
+          532,
+          538,
+          621
+        ],
+        "confidence": "medium"
+      }
+    ]
+  },
+  "Dominant_Follicle_13.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          210,
+          180,
+          485,
+          648
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_130.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          202,
+          300,
+          259,
+          363
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          188,
+          641,
+          233,
+          700
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          210,
+          551,
+          259,
+          617
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          221,
+          499,
+          256,
+          536
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          259,
+          408,
+          403,
+          617
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_131.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          269,
+          588,
+          363,
+          715
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          233,
+          591,
+          322,
+          691
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          383,
+          224,
+          513,
+          330
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          342,
+          236,
+          434,
+          301
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          371,
+          256,
+          669,
+          561
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_132.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          210,
+          292,
+          345,
+          452
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_133.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          231,
+          217,
+          493,
+          479
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          300,
+          508,
+          408,
+          642
+        ],
+        "confidence": "medium"
+      }
+    ]
+  },
+  "Dominant_Follicle_134.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          287,
+          256,
+          508,
+          485
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_135.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          233,
+          456,
+          425,
+          579
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          383,
+          537,
+          467,
+          597
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          229,
+          225,
+          344,
+          318
+        ],
+        "confidence": "medium"
+      }
+    ]
+  },
+  "Dominant_Follicle_136.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          238,
+          536,
+          323,
+          617
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_137.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          268,
+          217,
+          617,
+          583
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_138.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          336,
+          178,
+          517,
+          342
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          266,
+          321,
+          447,
+          517
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          223,
+          508,
+          360,
+          680
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_139.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          268,
+          228,
+          500,
+          458
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          205,
+          143,
+          312,
+          256
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          229,
+          597,
+          297,
+          640
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          268,
+          561,
+          321,
+          617
+        ],
+        "confidence": "medium"
+      }
+    ]
+  },
+  "Dominant_Follicle_14.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          193,
+          629,
+          290,
+          755
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_140.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          202,
+          256,
+          363,
+          484
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          215,
+          597,
+          269,
+          663
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_141.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          308,
+          143,
+          576,
+          457
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_142.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          291,
+          345,
+          499,
+          553
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          377,
+          187,
+          479,
+          310
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          477,
+          229,
+          541,
+          317
+        ],
+        "confidence": "medium"
+      }
+    ]
+  },
+  "Dominant_Follicle_143.jpg": {
+    "follicles": []
+  },
+  "Dominant_Follicle_144.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          183,
+          196,
+          290,
+          318
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          116,
+          629,
+          172,
+          690
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_145.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          211,
+          335,
+          412,
+          608
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_15.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          233,
+          34,
+          617,
+          485
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_16.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          233,
+          82,
+          476,
+          513
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_17.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          270,
+          393,
+          447,
+          617
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          182,
+          638,
+          258,
+          725
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          198,
+          219,
+          290,
+          314
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          468,
+          513,
+          512,
+          574
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          492,
+          194,
+          532,
+          255
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          558,
+          126,
+          618,
+          206
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          542,
+          281,
+          608,
+          381
+        ],
+        "confidence": "medium"
+      }
+    ]
+  },
+  "Dominant_Follicle_18.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          186,
+          159,
+          425,
+          494
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          256,
+          508,
+          388,
+          642
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_19.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          256,
+          408,
+          377,
+          551
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          436,
+          419,
+          533,
+          538
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_2.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          181,
+          401,
+          332,
+          574
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          178,
+          608,
+          360,
+          786
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          318,
+          452,
+          405,
+          590
+        ],
+        "confidence": "medium"
+      }
+    ]
+  },
+  "Dominant_Follicle_20.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          243,
+          442,
+          350,
+          584
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          211,
+          381,
+          269,
+          443
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          188,
+          514,
+          256,
+          597
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          256,
+          331,
+          303,
+          389
+        ],
+        "confidence": "medium"
+      }
+    ]
+  },
+  "Dominant_Follicle_21.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          361,
+          138,
+          606,
+          457
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_22.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          202,
+          500,
+          363,
+          642
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_23.jpg": {
+    "follicles": []
+  },
+  "Dominant_Follicle_24.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          182,
+          329,
+          323,
+          502
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_25.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          270,
+          114,
+          497,
+          477
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_26.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          180,
+          286,
+          282,
+          345
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          186,
+          723,
+          229,
+          771
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          169,
+          715,
+          217,
+          750
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          166,
+          741,
+          202,
+          786
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          163,
+          771,
+          199,
+          805
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          173,
+          805,
+          208,
+          838
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          176,
+          827,
+          208,
+          863
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          180,
+          849,
+          212,
+          882
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_27.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          179,
+          74,
+          479,
+          316
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_28.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          256,
+          297,
+          414,
+          453
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          301,
+          646,
+          423,
+          761
+        ],
+        "confidence": "medium"
+      }
+    ]
+  },
+  "Dominant_Follicle_29.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          185,
+          414,
+          321,
+          539
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          155,
+          286,
+          229,
+          344
+        ],
+        "confidence": "medium"
+      }
+    ]
+  },
+  "Dominant_Follicle_3.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          181,
+          360,
+          275,
+          477
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          116,
+          219,
+          169,
+          282
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          140,
+          271,
+          185,
+          307
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          151,
+          172,
+          219,
+          256
+        ],
+        "confidence": "medium"
+      }
+    ]
+  },
+  "Dominant_Follicle_30.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          217,
+          319,
+          396,
+          479
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_31.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          201,
+          411,
+          281,
+          513
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_33.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          202,
+          61,
+          292,
+          342
+        ],
+        "confidence": "medium"
+      }
+    ]
+  },
+  "Dominant_Follicle_34.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          210,
+          286,
+          345,
+          457
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          242,
+          457,
+          395,
+          617
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_35.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          188,
+          329,
+          323,
+          508
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_36.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          233,
+          377,
+          499,
+          607
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_37.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          188,
+          169,
+          290,
+          276
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          203,
+          260,
+          421,
+          513
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          278,
+          222,
+          381,
+          303
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          308,
+          11,
+          401,
+          149
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_38.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          183,
+          274,
+          327,
+          461
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          140,
+          203,
+          220,
+          281
+        ],
+        "confidence": "medium"
+      }
+    ]
+  },
+  "Dominant_Follicle_39.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          231,
+          256,
+          479,
+          617
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          233,
+          185,
+          342,
+          287
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          408,
+          181,
+          485,
+          281
+        ],
+        "confidence": "medium"
+      }
+    ]
+  },
+  "Dominant_Follicle_4.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          180,
+          189,
+          452,
+          457
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_40.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          287,
+          217,
+          472,
+          551
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_41.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          383,
+          485,
+          642,
+          673
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          170,
+          78,
+          344,
+          256
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_42.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          185,
+          550,
+          304,
+          695
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_43.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          312,
+          342,
+          377,
+          426
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          330,
+          418,
+          493,
+          551
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_44.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          201,
+          467,
+          335,
+          613
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          267,
+          683,
+          385,
+          775
+        ],
+        "confidence": "medium"
+      }
+    ]
+  },
+  "Dominant_Follicle_45.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          217,
+          138,
+          414,
+          281
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          242,
+          229,
+          426,
+          363
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          438,
+          329,
+          508,
+          388
+        ],
+        "confidence": "medium"
+      }
+    ]
+  },
+  "Dominant_Follicle_46.jpg": {
+    "follicles": []
+  },
+  "Dominant_Follicle_47.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          202,
+          418,
+          363,
+          642
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_48.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          209,
+          210,
+          297,
+          307
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_49.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          217,
+          224,
+          342,
+          377
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_5.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          377,
+          133,
+          518,
+          415
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_50.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          256,
+          229,
+          508,
+          479
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_51.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          188,
+          735,
+          335,
+          908
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          211,
+          442,
+          401,
+          622
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_52.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          268,
+          508,
+          388,
+          606
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          229,
+          606,
+          286,
+          691
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_53.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          212,
+          561,
+          342,
+          695
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          304,
+          715,
+          426,
+          805
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_54.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          308,
+          229,
+          425,
+          383
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          217,
+          293,
+          295,
+          367
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          217,
+          414,
+          295,
+          485
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          214,
+          570,
+          313,
+          747
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_55.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          321,
+          381,
+          461,
+          581
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_56.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          292,
+          311,
+          363,
+          388
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_57.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          202,
+          256,
+          363,
+          479
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          368,
+          456,
+          448,
+          642
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_58.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          238,
+          155,
+          377,
+          286
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          438,
+          268,
+          551,
+          382
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          274,
+          253,
+          363,
+          342
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_59.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          219,
+          286,
+          345,
+          514
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_6.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          188,
+          169,
+          396,
+          471
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          181,
+          107,
+          309,
+          298
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          410,
+          189,
+          532,
+          403
+        ],
+        "confidence": "medium"
+      }
+    ]
+  },
+  "Dominant_Follicle_60.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          278,
+          330,
+          321,
+          485
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          270,
+          683,
+          311,
+          762
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          435,
+          650,
+          489,
+          743
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          426,
+          175,
+          524,
+          381
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_61.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          292,
+          337,
+          354,
+          456
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          290,
+          642,
+          358,
+          715
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          433,
+          654,
+          508,
+          719
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          415,
+          188,
+          538,
+          318
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_62.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          383,
+          143,
+          508,
+          300
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          185,
+          297,
+          256,
+          375
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          229,
+          392,
+          273,
+          485
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          179,
+          715,
+          248,
+          786
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_63.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          270,
+          524,
+          461,
+          765
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_64.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          334,
+          406,
+          493,
+          715
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          564,
+          497,
+          638,
+          635
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_65.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          202,
+          308,
+          286,
+          399
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          256,
+          229,
+          508,
+          527
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_66.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          299,
+          426,
+          485,
+          642
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_67.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          392,
+          418,
+          508,
+          576
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          215,
+          298,
+          256,
+          377
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          244,
+          268,
+          292,
+          316
+        ],
+        "confidence": "medium"
+      }
+    ]
+  },
+  "Dominant_Follicle_68.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          210,
+          425,
+          307,
+          551
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_69.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          292,
+          35,
+          508,
+          315
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          430,
+          323,
+          551,
+          485
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          383,
+          462,
+          513,
+          606
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_7.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          207,
+          361,
+          318,
+          485
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          292,
+          422,
+          381,
+          551
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          211,
+          483,
+          318,
+          597
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          318,
+          532,
+          431,
+          627
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          381,
+          563,
+          502,
+          692
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          468,
+          608,
+          561,
+          717
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          197,
+          565,
+          301,
+          662
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          276,
+          616,
+          372,
+          747
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          181,
+          629,
+          283,
+          736
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          179,
+          690,
+          249,
+          785
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          375,
+          686,
+          458,
+          804
+        ],
+        "confidence": "medium"
+      }
+    ]
+  },
+  "Dominant_Follicle_70.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          213,
+          344,
+          391,
+          508
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          198,
+          229,
+          301,
+          337
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          217,
+          513,
+          290,
+          591
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          388,
+          521,
+          484,
+          642
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_71.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          180,
+          377,
+          289,
+          500
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          181,
+          608,
+          227,
+          672
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          268,
+          561,
+          371,
+          697
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_72.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          174,
+          256,
+          363,
+          491
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_73.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          179,
+          122,
+          377,
+          297
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          217,
+          256,
+          312,
+          377
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          254,
+          308,
+          308,
+          388
+        ],
+        "confidence": "medium"
+      }
+    ]
+  },
+  "Dominant_Follicle_74.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          210,
+          138,
+          363,
+          342
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          256,
+          414,
+          286,
+          485
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          242,
+          485,
+          281,
+          550
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          268,
+          521,
+          310,
+          606
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_75.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          292,
+          324,
+          508,
+          513
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          363,
+          229,
+          456,
+          312
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          322,
+          228,
+          380,
+          291
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_76.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          188,
+          355,
+          222,
+          401
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          140,
+          439,
+          276,
+          597
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          272,
+          452,
+          335,
+          549
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_77.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          268,
+          64,
+          479,
+          312
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          382,
+          485,
+          591,
+          742
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_78.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          251,
+          345,
+          499,
+          550
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          377,
+          229,
+          513,
+          329
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_79.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          268,
+          143,
+          491,
+          342
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_8.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          270,
+          273,
+          502,
+          574
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          588,
+          308,
+          693,
+          410
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          602,
+          477,
+          655,
+          545
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          803,
+          442,
+          856,
+          540
+        ],
+        "confidence": "low"
+      }
+    ]
+  },
+  "Dominant_Follicle_80.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          242,
+          418,
+          472,
+          642
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          318,
+          228,
+          550,
+          379
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_81.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          231,
+          259,
+          472,
+          588
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_82.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          337,
+          269,
+          520,
+          521
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          211,
+          160,
+          273,
+          265
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          174,
+          52,
+          237,
+          145
+        ],
+        "confidence": "medium"
+      }
+    ]
+  },
+  "Dominant_Follicle_83.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          188,
+          172,
+          332,
+          313
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_84.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          471,
+          379,
+          616,
+          518
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          462,
+          542,
+          617,
+          681
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_85.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          431,
+          342,
+          550,
+          455
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_86.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          433,
+          286,
+          577,
+          425
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_87.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          308,
+          408,
+          542,
+          741
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_88.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          390,
+          169,
+          627,
+          493
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          363,
+          508,
+          428,
+          597
+        ],
+        "confidence": "medium"
+      }
+    ]
+  },
+  "Dominant_Follicle_89.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          258,
+          297,
+          455,
+          508
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_9.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          228,
+          185,
+          452,
+          342
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_90.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          230,
+          319,
+          396,
+          514
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_91.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          180,
+          429,
+          321,
+          608
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_92.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          217,
+          377,
+          392,
+          600
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_93.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          202,
+          64,
+          479,
+          363
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_94.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          210,
+          577,
+          400,
+          715
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          407,
+          617,
+          479,
+          691
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_95.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          188,
+          117,
+          350,
+          314
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_96.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          212,
+          423,
+          401,
+          582
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Dominant_Follicle_97.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          269,
+          345,
+          577,
+          606
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          240,
+          631,
+          330,
+          771
+        ],
+        "confidence": "medium"
+      }
+    ]
+  },
+  "Dominant_Follicle_98.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          225,
+          71,
+          450,
+          289
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          203,
+          303,
+          274,
+          401
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          205,
+          500,
+          274,
+          590
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          233,
+          425,
+          308,
+          507
+        ],
+        "confidence": "low"
+      },
+      {
+        "box_2d": [
+          268,
+          377,
+          322,
+          421
+        ],
+        "confidence": "low"
+      },
+      {
+        "box_2d": [
+          270,
+          452,
+          390,
+          551
+        ],
+        "confidence": "medium"
+      }
+    ]
+  },
+  "Dominant_Follicle_99.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          219,
+          425,
+          373,
+          577
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Normal_1.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          228,
+          159,
+          316,
+          229
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          185,
+          210,
+          268,
+          269
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          242,
+          342,
+          333,
+          414
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          205,
+          356,
+          256,
+          408
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          169,
+          377,
+          233,
+          438
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          278,
+          413,
+          354,
+          484
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          163,
+          424,
+          228,
+          479
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          260,
+          480,
+          322,
+          550
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          380,
+          573,
+          458,
+          642
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          632,
+          277,
+          723,
+          361
+        ],
+        "confidence": "medium"
+      }
+    ]
+  },
+  "Normal_10.jpg": {
+    "follicles": []
+  },
+  "Normal_11.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          256,
+          771,
+          377,
+          878
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          606,
+          642,
+          747,
+          790
+        ],
+        "confidence": "low"
+      },
+      {
+        "box_2d": [
+          632,
+          229,
+          747,
+          329
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          476,
+          185,
+          609,
+          291
+        ],
+        "confidence": "medium"
+      }
+    ]
+  },
+  "Normal_12.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          410,
+          311,
+          472,
+          400
+        ],
+        "confidence": "low"
+      }
+    ]
+  },
+  "Normal_13.jpg": {
+    "follicles": []
+  },
+  "Normal_14.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          607,
+          211,
+          699,
+          354
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Normal_15.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          786,
+          408,
+          878,
+          494
+        ],
+        "confidence": "low"
+      }
+    ]
+  },
+  "Normal_16.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          297,
+          452,
+          377,
+          528
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          408,
+          451,
+          494,
+          537
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          304,
+          387,
+          389,
+          473
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Normal_17.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          258,
+          359,
+          452,
+          518
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Normal_18.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          112,
+          517,
+          189,
+          627
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          188,
+          659,
+          321,
+          780
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          201,
+          449,
+          290,
+          563
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          0,
+          219,
+          44,
+          274
+        ],
+        "confidence": "low"
+      }
+    ]
+  },
+  "Normal_19.jpg": {
+    "follicles": []
+  },
+  "Normal_2.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          431,
+          225,
+          499,
+          289
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Normal_20.jpg": {
+    "follicles": []
+  },
+  "Normal_21.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          233,
+          536,
+          415,
+          700
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          138,
+          597,
+          217,
+          691
+        ],
+        "confidence": "medium"
+      }
+    ]
+  },
+  "Normal_22.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          431,
+          456,
+          513,
+          576
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          472,
+          588,
+          531,
+          642
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Normal_23.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          383,
+          506,
+          456,
+          714
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          576,
+          382,
+          683,
+          509
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          513,
+          377,
+          591,
+          473
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          293,
+          351,
+          389,
+          493
+        ],
+        "confidence": "low"
+      }
+    ]
+  },
+  "Normal_24.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          377,
+          508,
+          450,
+          642
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          472,
+          433,
+          542,
+          502
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          570,
+          458,
+          638,
+          535
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          358,
+          383,
+          418,
+          475
+        ],
+        "confidence": "medium"
+      }
+    ]
+  },
+  "Normal_25.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          188,
+          355,
+          237,
+          401
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          136,
+          319,
+          185,
+          362
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          198,
+          290,
+          244,
+          335
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          278,
+          354,
+          323,
+          403
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          276,
+          276,
+          321,
+          318
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          360,
+          480,
+          403,
+          532
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          297,
+          513,
+          345,
+          563
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          211,
+          411,
+          261,
+          461
+        ],
+        "confidence": "medium"
+      }
+    ]
+  },
+  "Normal_26.jpg": {
+    "follicles": []
+  },
+  "Normal_27.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          377,
+          299,
+          418,
+          344
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          433,
+          296,
+          476,
+          341
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          485,
+          470,
+          513,
+          512
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          529,
+          424,
+          566,
+          471
+        ],
+        "confidence": "medium"
+      }
+    ]
+  },
+  "Normal_28.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          0,
+          340,
+          217,
+          711
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Normal_29.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          399,
+          532,
+          452,
+          608
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          343,
+          563,
+          396,
+          659
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          287,
+          513,
+          332,
+          606
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          215,
+          521,
+          269,
+          616
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          189,
+          569,
+          237,
+          657
+        ],
+        "confidence": "low"
+      }
+    ]
+  },
+  "Normal_3.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          213,
+          292,
+          299,
+          485
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          202,
+          552,
+          342,
+          711
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          256,
+          363,
+          377,
+          508
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Normal_30.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          231,
+          459,
+          500,
+          718
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          122,
+          251,
+          228,
+          391
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          355,
+          278,
+          457,
+          438
+        ],
+        "confidence": "medium"
+      }
+    ]
+  },
+  "Normal_31.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          211,
+          497,
+          266,
+          563
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          378,
+          517,
+          431,
+          584
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          267,
+          529,
+          313,
+          585
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          326,
+          545,
+          372,
+          606
+        ],
+        "confidence": "medium"
+      }
+    ]
+  },
+  "Normal_33.jpg": {
+    "follicles": []
+  },
+  "Normal_34.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          213,
+          185,
+          281,
+          268
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          233,
+          259,
+          329,
+          342
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          383,
+          202,
+          459,
+          278
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          377,
+          268,
+          441,
+          338
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Normal_35.jpg": {
+    "follicles": []
+  },
+  "Normal_36.jpg": {
+    "follicles": []
+  },
+  "Normal_37.jpg": {
+    "follicles": []
+  },
+  "Normal_38.jpg": {
+    "follicles": []
+  },
+  "Normal_39.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          323,
+          342,
+          421,
+          442
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          431,
+          314,
+          521,
+          412
+        ],
+        "confidence": "medium"
+      }
+    ]
+  },
+  "Normal_4.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          169,
+          185,
+          363,
+          344
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          380,
+          229,
+          518,
+          366
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Normal_40.jpg": {
+    "follicles": []
+  },
+  "Normal_41.jpg": {
+    "follicles": []
+  },
+  "Normal_42.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          292,
+          300,
+          379,
+          400
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          506,
+          741,
+          600,
+          860
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "Normal_5.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          517,
+          529,
+          608,
+          590
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          318,
+          237,
+          490,
+          362
+        ],
+        "confidence": "low"
+      }
+    ]
+  },
+  "Normal_6.jpg": {
+    "follicles": []
+  },
+  "Normal_7.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          471,
+          492,
+          606,
+          563
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          514,
+          532,
+          618,
+          597
+        ],
+        "confidence": "medium"
+      }
+    ]
+  },
+  "Normal_8.jpg": {
+    "follicles": []
+  },
+  "Normal_9.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          383,
+          289,
+          500,
+          374
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          284,
+          256,
+          424,
+          363
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          574,
+          617,
+          619,
+          677
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          365,
+          264,
+          423,
+          308
+        ],
+        "confidence": "medium"
+      }
+    ]
+  },
+  "PCO_1.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          201,
+          169,
+          321,
+          281
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          182,
+          332,
+          288,
+          442
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          198,
+          482,
+          305,
+          591
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          278,
+          290,
+          363,
+          381
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          308,
+          403,
+          396,
+          508
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "PCO_10.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          75,
+          451,
+          137,
+          545
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          76,
+          616,
+          178,
+          715
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "PCO_100.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          268,
+          300,
+          392,
+          499
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          430,
+          289,
+          561,
+          499
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          256,
+          146,
+          485,
+          301
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          383,
+          500,
+          500,
+          646
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          283,
+          479,
+          403,
+          617
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          576,
+          542,
+          677,
+          654
+        ],
+        "confidence": "medium"
+      }
+    ]
+  },
+  "PCO_101.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          188,
+          597,
+          260,
+          680
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          211,
+          399,
+          344,
+          560
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          243,
+          276,
+          334,
+          388
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          390,
+          319,
+          495,
+          452
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "PCO_102.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          297,
+          494,
+          396,
+          617
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          286,
+          613,
+          408,
+          715
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          576,
+          433,
+          717,
+          561
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          437,
+          490,
+          511,
+          577
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          485,
+          550,
+          536,
+          606
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          82,
+          457,
+          138,
+          522
+        ],
+        "confidence": "low"
+      }
+    ]
+  },
+  "PCO_103.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          213,
+          508,
+          345,
+          711
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          169,
+          518,
+          289,
+          747
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          162,
+          308,
+          268,
+          457
+        ],
+        "confidence": "low"
+      }
+    ]
+  },
+  "PCO_104.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          210,
+          180,
+          308,
+          301
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          224,
+          414,
+          311,
+          508
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "PCO_105.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          291,
+          345,
+          364,
+          453
+        ],
+        "confidence": "medium"
+      }
+    ]
+  },
+  "PCO_106.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          269,
+          345,
+          363,
+          457
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          377,
+          392,
+          457,
+          485
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "PCO_107.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          291,
+          646,
+          345,
+          761
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          337,
+          576,
+          414,
+          642
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          383,
+          425,
+          493,
+          521
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          434,
+          86,
+          566,
+          185
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "PCO_108.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          468,
+          574,
+          545,
+          663
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          277,
+          517,
+          343,
+          606
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          363,
+          401,
+          461,
+          532
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "PCO_109.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          188,
+          451,
+          230,
+          508
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          186,
+          506,
+          230,
+          560
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          203,
+          417,
+          246,
+          459
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          267,
+          396,
+          311,
+          451
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          246,
+          459,
+          290,
+          508
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          232,
+          513,
+          271,
+          567
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          303,
+          440,
+          341,
+          500
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          278,
+          510,
+          313,
+          567
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          254,
+          614,
+          303,
+          679
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          363,
+          637,
+          439,
+          715
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          337,
+          720,
+          391,
+          785
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          198,
+          725,
+          256,
+          788
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "PCO_11.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          268,
+          185,
+          425,
+          342
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          333,
+          391,
+          473,
+          518
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "PCO_110.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          188,
+          269,
+          298,
+          353
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          178,
+          360,
+          269,
+          442
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          170,
+          485,
+          274,
+          580
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          290,
+          399,
+          368,
+          506
+        ],
+        "confidence": "medium"
+      }
+    ]
+  },
+  "PCO_111.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          203,
+          137,
+          280,
+          222
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          243,
+          229,
+          323,
+          313
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          308,
+          175,
+          381,
+          258
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          346,
+          219,
+          411,
+          298
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          234,
+          309,
+          290,
+          379
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "PCO_112.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          318,
+          489,
+          362,
+          584
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          200,
+          563,
+          230,
+          610
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          278,
+          477,
+          303,
+          568
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          303,
+          381,
+          335,
+          477
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          273,
+          342,
+          309,
+          442
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          245,
+          331,
+          280,
+          442
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          228,
+          420,
+          273,
+          532
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "PCO_113.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          278,
+          142,
+          381,
+          250
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          334,
+          219,
+          439,
+          361
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          390,
+          319,
+          495,
+          452
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "PCO_114.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          183,
+          219,
+          237,
+          298
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "PCO_115.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          256,
+          152,
+          378,
+          300
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          108,
+          804,
+          210,
+          936
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          272,
+          0,
+          420,
+          116
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          196,
+          552,
+          280,
+          714
+        ],
+        "confidence": "medium"
+      }
+    ]
+  },
+  "PCO_116.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          183,
+          563,
+          275,
+          665
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          277,
+          567,
+          345,
+          680
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "PCO_117.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          180,
+          247,
+          243,
+          401
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          211,
+          715,
+          301,
+          804
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          164,
+          617,
+          219,
+          720
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          140,
+          680,
+          194,
+          767
+        ],
+        "confidence": "medium"
+      }
+    ]
+  },
+  "PCO_12.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          202,
+          259,
+          363,
+          508
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "PCO_13.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          182,
+          237,
+          269,
+          368
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          270,
+          203,
+          334,
+          274
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "PCO_14.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          225,
+          286,
+          310,
+          577
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "PCO_15.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          188,
+          321,
+          273,
+          439
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          168,
+          126,
+          275,
+          274
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          198,
+          434,
+          256,
+          508
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          201,
+          566,
+          222,
+          642
+        ],
+        "confidence": "low"
+      },
+      {
+        "box_2d": [
+          186,
+          682,
+          239,
+          792
+        ],
+        "confidence": "medium"
+      }
+    ]
+  },
+  "PCO_16.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          212,
+          401,
+          281,
+          563
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          262,
+          458,
+          305,
+          529
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          140,
+          684,
+          185,
+          755
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          257,
+          584,
+          301,
+          706
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          334,
+          532,
+          381,
+          650
+        ],
+        "confidence": "medium"
+      }
+    ]
+  },
+  "PCO_17.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          258,
+          225,
+          318,
+          289
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          300,
+          335,
+          377,
+          485
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          433,
+          508,
+          482,
+          561
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          390,
+          616,
+          438,
+          679
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          322,
+          642,
+          383,
+          711
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          506,
+          597,
+          560,
+          664
+        ],
+        "confidence": "low"
+      }
+    ]
+  },
+  "PCO_18.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          286,
+          342,
+          418,
+          521
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          408,
+          348,
+          485,
+          462
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          409,
+          485,
+          473,
+          589
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          500,
+          452,
+          612,
+          528
+        ],
+        "confidence": "medium"
+      }
+    ]
+  },
+  "PCO_19.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          217,
+          499,
+          301,
+          606
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          430,
+          289,
+          591,
+          392
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          448,
+          377,
+          617,
+          561
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "PCO_2.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          188,
+          114,
+          285,
+          237
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          243,
+          148,
+          350,
+          274
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          336,
+          175,
+          417,
+          281
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          270,
+          222,
+          344,
+          349
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          217,
+          284,
+          303,
+          396
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          390,
+          241,
+          550,
+          521
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "PCO_20.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          212,
+          126,
+          307,
+          218
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          311,
+          215,
+          428,
+          317
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          378,
+          203,
+          513,
+          302
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "PCO_21.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          188,
+          321,
+          332,
+          452
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          203,
+          455,
+          290,
+          563
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "PCO_22.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          278,
+          117,
+          396,
+          230
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          386,
+          26,
+          480,
+          156
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          516,
+          127,
+          650,
+          275
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          334,
+          269,
+          442,
+          381
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          353,
+          396,
+          446,
+          529
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          187,
+          580,
+          267,
+          725
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          217,
+          394,
+          305,
+          545
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          207,
+          198,
+          298,
+          335
+        ],
+        "confidence": "medium"
+      }
+    ]
+  },
+  "PCO_23.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          180,
+          584,
+          298,
+          775
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          272,
+          318,
+          417,
+          514
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          316,
+          608,
+          432,
+          792
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          465,
+          597,
+          596,
+          762
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          421,
+          311,
+          550,
+          523
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          555,
+          362,
+          708,
+          592
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          450,
+          680,
+          537,
+          786
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          211,
+          483,
+          318,
+          606
+        ],
+        "confidence": "medium"
+      }
+    ]
+  },
+  "PCO_24.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          203,
+          316,
+          290,
+          574
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          368,
+          258,
+          439,
+          390
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          376,
+          323,
+          463,
+          482
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          425,
+          477,
+          487,
+          638
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "PCO_25.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          188,
+          597,
+          269,
+          706
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          198,
+          489,
+          290,
+          584
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          203,
+          301,
+          313,
+          442
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          168,
+          300,
+          233,
+          401
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          247,
+          513,
+          321,
+          622
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          306,
+          508,
+          447,
+          720
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          240,
+          271,
+          497,
+          856
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "PCO_26.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          278,
+          187,
+          360,
+          290
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          321,
+          237,
+          439,
+          366
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          228,
+          303,
+          335,
+          451
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          224,
+          521,
+          359,
+          689
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          435,
+          114,
+          520,
+          260
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          538,
+          269,
+          609,
+          399
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          454,
+          342,
+          574,
+          511
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          419,
+          528,
+          545,
+          650
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "PCO_28.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          144,
+          215,
+          233,
+          260
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          183,
+          232,
+          242,
+          278
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          169,
+          185,
+          229,
+          231
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          166,
+          155,
+          215,
+          202
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "PCO_29.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          268,
+          214,
+          415,
+          405
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          363,
+          452,
+          493,
+          600
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          375,
+          317,
+          497,
+          462
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          431,
+          210,
+          566,
+          344
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          461,
+          344,
+          616,
+          508
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          606,
+          322,
+          715,
+          467
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          576,
+          175,
+          723,
+          327
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "PCO_3.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          188,
+          269,
+          266,
+          368
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          316,
+          172,
+          439,
+          298
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          371,
+          305,
+          477,
+          438
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          203,
+          396,
+          520,
+          608
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "PCO_30.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          278,
+          273,
+          335,
+          334
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          339,
+          310,
+          428,
+          597
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "PCO_31.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          210,
+          292,
+          345,
+          472
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          242,
+          485,
+          342,
+          591
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          308,
+          475,
+          408,
+          579
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          185,
+          606,
+          282,
+          684
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          278,
+          597,
+          365,
+          684
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          372,
+          479,
+          430,
+          561
+        ],
+        "confidence": "low"
+      }
+    ]
+  },
+  "PCO_32.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          140,
+          626,
+          237,
+          720
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          211,
+          574,
+          311,
+          672
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          287,
+          420,
+          399,
+          563
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          246,
+          617,
+          344,
+          711
+        ],
+        "confidence": "medium"
+      }
+    ]
+  },
+  "PCO_33.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          188,
+          126,
+          309,
+          276
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          211,
+          0,
+          313,
+          117
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          300,
+          11,
+          351,
+          80
+        ],
+        "confidence": "low"
+      }
+    ]
+  },
+  "PCO_34.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          188,
+          617,
+          242,
+          681
+        ],
+        "confidence": "medium"
+      }
+    ]
+  },
+  "PCO_35.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          188,
+          290,
+          240,
+          362
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          211,
+          319,
+          273,
+          401
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          267,
+          335,
+          320,
+          396
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          257,
+          409,
+          315,
+          480
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "PCO_36.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          140,
+          224,
+          237,
+          331
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          336,
+          290,
+          396,
+          360
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          212,
+          175,
+          303,
+          276
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          257,
+          218,
+          331,
+          319
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          180,
+          272,
+          279,
+          395
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          206,
+          344,
+          250,
+          418
+        ],
+        "confidence": "medium"
+      }
+    ]
+  },
+  "PCO_37.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          183,
+          608,
+          256,
+          688
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          211,
+          747,
+          280,
+          831
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "PCO_38.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          292,
+          593,
+          377,
+          695
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "PCO_39.jpg": {
+    "follicles": []
+  },
+  "PCO_4.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          137,
+          180,
+          345,
+          286
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          571,
+          786,
+          642,
+          872
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          110,
+          169,
+          229,
+          342
+        ],
+        "confidence": "medium"
+      }
+    ]
+  },
+  "PCO_40.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          180,
+          52,
+          342,
+          335
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          313,
+          319,
+          412,
+          513
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          415,
+          126,
+          497,
+          308
+        ],
+        "confidence": "medium"
+      }
+    ]
+  },
+  "PCO_41.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          267,
+          107,
+          415,
+          250
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          287,
+          278,
+          410,
+          424
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          438,
+          333,
+          531,
+          452
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          606,
+          143,
+          715,
+          281
+        ],
+        "confidence": "low"
+      }
+    ]
+  },
+  "PCO_42.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          376,
+          271,
+          483,
+          520
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          334,
+          151,
+          401,
+          350
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          287,
+          281,
+          360,
+          526
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "PCO_43.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          243,
+          532,
+          335,
+          638
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          200,
+          608,
+          259,
+          706
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          188,
+          521,
+          250,
+          622
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          182,
+          452,
+          245,
+          549
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          204,
+          386,
+          329,
+          524
+        ],
+        "confidence": "medium"
+      }
+    ]
+  },
+  "PCO_44.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          255,
+          233,
+          290,
+          276
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          247,
+          280,
+          280,
+          318
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          239,
+          305,
+          275,
+          335
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          247,
+          597,
+          300,
+          712
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          201,
+          650,
+          241,
+          712
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          230,
+          717,
+          269,
+          785
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          413,
+          608,
+          477,
+          725
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "PCO_45.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          180,
+          183,
+          256,
+          286
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          363,
+          45,
+          493,
+          155
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          576,
+          169,
+          650,
+          425
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          435,
+          452,
+          508,
+          542
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          330,
+          498,
+          414,
+          588
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "PCO_46.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          225,
+          228,
+          311,
+          308
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          68,
+          576,
+          152,
+          695
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "PCO_47.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          213,
+          185,
+          300,
+          383
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          386,
+          155,
+          472,
+          259
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          339,
+          456,
+          477,
+          597
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          433,
+          297,
+          542,
+          477
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "PCO_48.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          251,
+          155,
+          354,
+          297
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          229,
+          96,
+          321,
+          227
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          205,
+          185,
+          300,
+          330
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          289,
+          138,
+          377,
+          266
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "PCO_49.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          180,
+          290,
+          271,
+          480
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          201,
+          575,
+          303,
+          686
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          287,
+          490,
+          347,
+          590
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "PCO_5.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          78,
+          621,
+          142,
+          706
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          278,
+          514,
+          381,
+          624
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          215,
+          388,
+          303,
+          501
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          188,
+          483,
+          266,
+          616
+        ],
+        "confidence": "low"
+      }
+    ]
+  },
+  "PCO_50.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          316,
+          329,
+          415,
+          426
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          300,
+          229,
+          415,
+          330
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "PCO_51.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          278,
+          608,
+          330,
+          687
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          363,
+          532,
+          427,
+          638
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          334,
+          529,
+          381,
+          621
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          226,
+          730,
+          290,
+          835
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          228,
+          114,
+          301,
+          237
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          326,
+          126,
+          396,
+          222
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          399,
+          172,
+          467,
+          282
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "PCO_52.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          215,
+          273,
+          298,
+          362
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          227,
+          396,
+          311,
+          493
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "PCO_53.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          188,
+          329,
+          237,
+          437
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          198,
+          442,
+          241,
+          542
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          212,
+          532,
+          252,
+          606
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          223,
+          178,
+          281,
+          319
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          267,
+          342,
+          331,
+          461
+        ],
+        "confidence": "medium"
+      }
+    ]
+  },
+  "PCO_54.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          292,
+          408,
+          415,
+          508
+        ],
+        "confidence": "medium"
+      }
+    ]
+  },
+  "PCO_55.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          201,
+          161,
+          319,
+          281
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          221,
+          513,
+          316,
+          626
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          278,
+          269,
+          368,
+          381
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          308,
+          437,
+          380,
+          521
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          245,
+          344,
+          281,
+          444
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          215,
+          417,
+          267,
+          506
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          207,
+          303,
+          275,
+          404
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "PCO_56.jpg": {
+    "follicles": []
+  },
+  "PCO_57.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          188,
+          269,
+          317,
+          393
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          308,
+          237,
+          429,
+          370
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          390,
+          397,
+          452,
+          499
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          318,
+          411,
+          398,
+          513
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          211,
+          401,
+          324,
+          617
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          193,
+          646,
+          267,
+          831
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "PCO_58.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          435,
+          126,
+          485,
+          237
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          426,
+          219,
+          483,
+          311
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          399,
+          365,
+          452,
+          461
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          390,
+          486,
+          452,
+          608
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          374,
+          617,
+          442,
+          735
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          334,
+          732,
+          401,
+          848
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          270,
+          775,
+          330,
+          893
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          223,
+          755,
+          280,
+          853
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          471,
+          332,
+          532,
+          428
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          447,
+          453,
+          513,
+          577
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          431,
+          575,
+          487,
+          692
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          412,
+          697,
+          466,
+          814
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          363,
+          804,
+          439,
+          922
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "PCO_59.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          181,
+          269,
+          237,
+          345
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          182,
+          341,
+          261,
+          423
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          215,
+          222,
+          311,
+          329
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          243,
+          196,
+          303,
+          271
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          216,
+          442,
+          281,
+          514
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          253,
+          440,
+          313,
+          506
+        ],
+        "confidence": "medium"
+      }
+    ]
+  },
+  "PCO_6.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          215,
+          396,
+          421,
+          622
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          565,
+          477,
+          725,
+          663
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          323,
+          623,
+          377,
+          706
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          380,
+          650,
+          439,
+          736
+        ],
+        "confidence": "medium"
+      }
+    ]
+  },
+  "PCO_60.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          188,
+          269,
+          290,
+          393
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          210,
+          412,
+          281,
+          513
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          267,
+          187,
+          347,
+          348
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          291,
+          483,
+          335,
+          547
+        ],
+        "confidence": "medium"
+      }
+    ]
+  },
+  "PCO_61.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          278,
+          117,
+          396,
+          275
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          386,
+          303,
+          477,
+          492
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          257,
+          521,
+          381,
+          712
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "PCO_62.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          308,
+          330,
+          425,
+          414
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "PCO_63.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          188,
+          381,
+          237,
+          444
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          180,
+          441,
+          230,
+          503
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          178,
+          517,
+          219,
+          582
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          203,
+          563,
+          252,
+          624
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          296,
+          421,
+          335,
+          492
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          303,
+          236,
+          363,
+          370
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          294,
+          520,
+          337,
+          616
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "PCO_64.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          268,
+          438,
+          344,
+          508
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          435,
+          471,
+          501,
+          537
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          437,
+          224,
+          535,
+          300
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "PCO_65.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          278,
+          281,
+          381,
+          397
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          267,
+          513,
+          335,
+          621
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          257,
+          638,
+          321,
+          764
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          363,
+          219,
+          483,
+          353
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          386,
+          385,
+          498,
+          521
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          211,
+          747,
+          287,
+          866
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          259,
+          874,
+          329,
+          974
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          500,
+          399,
+          631,
+          545
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          638,
+          237,
+          740,
+          372
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          635,
+          345,
+          747,
+          496
+        ],
+        "confidence": "medium"
+      }
+    ]
+  },
+  "PCO_66.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          217,
+          377,
+          289,
+          551
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          363,
+          588,
+          424,
+          658
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          268,
+          531,
+          342,
+          620
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          290,
+          711,
+          367,
+          791
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          188,
+          783,
+          274,
+          867
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          392,
+          878,
+          462,
+          960
+        ],
+        "confidence": "medium"
+      }
+    ]
+  },
+  "PCO_67.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          247,
+          432,
+          311,
+          492
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          363,
+          273,
+          584,
+          520
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "PCO_68.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          278,
+          117,
+          345,
+          237
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          264,
+          273,
+          317,
+          439
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          390,
+          119,
+          497,
+          266
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          394,
+          461,
+          469,
+          574
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          469,
+          290,
+          545,
+          469
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "PCO_69.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          201,
+          574,
+          381,
+          781
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          336,
+          563,
+          444,
+          730
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          386,
+          196,
+          506,
+          396
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          292,
+          237,
+          362,
+          439
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "PCO_7.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          434,
+          642,
+          617,
+          820
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          606,
+          677,
+          741,
+          838
+        ],
+        "confidence": "medium"
+      }
+    ]
+  },
+  "PCO_70.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          210,
+          300,
+          284,
+          456
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          256,
+          403,
+          318,
+          488
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          286,
+          425,
+          339,
+          508
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          253,
+          503,
+          316,
+          588
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          210,
+          460,
+          278,
+          528
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "PCO_71.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          188,
+          222,
+          248,
+          281
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          277,
+          243,
+          347,
+          307
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "PCO_72.jpg": {
+    "follicles": []
+  },
+  "PCO_73.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          278,
+          439,
+          394,
+          574
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          381,
+          461,
+          444,
+          578
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          259,
+          680,
+          400,
+          893
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "PCO_74.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          287,
+          256,
+          617,
+          686
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          300,
+          140,
+          424,
+          228
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          571,
+          342,
+          691,
+          506
+        ],
+        "confidence": "low"
+      }
+    ]
+  },
+  "PCO_75.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          234,
+          300,
+          289,
+          383
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          367,
+          278,
+          458,
+          361
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          392,
+          342,
+          472,
+          508
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "PCO_76.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          308,
+          0,
+          488,
+          146
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          318,
+          203,
+          401,
+          359
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          211,
+          237,
+          269,
+          362
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          204,
+          39,
+          292,
+          172
+        ],
+        "confidence": "medium"
+      }
+    ]
+  },
+  "PCO_77.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          210,
+          589,
+          286,
+          664
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          181,
+          613,
+          237,
+          691
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          233,
+          342,
+          301,
+          425
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          372,
+          395,
+          452,
+          479
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          322,
+          521,
+          400,
+          606
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          286,
+          457,
+          349,
+          539
+        ],
+        "confidence": "medium"
+      }
+    ]
+  },
+  "PCO_78.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          188,
+          574,
+          281,
+          680
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          211,
+          483,
+          273,
+          563
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          257,
+          353,
+          309,
+          440
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          287,
+          439,
+          344,
+          532
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          250,
+          413,
+          290,
+          484
+        ],
+        "confidence": "low"
+      },
+      {
+        "box_2d": [
+          182,
+          385,
+          237,
+          477
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          151,
+          415,
+          203,
+          506
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          296,
+          529,
+          350,
+          618
+        ],
+        "confidence": "medium"
+      }
+    ]
+  },
+  "PCO_79.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          363,
+          425,
+          493,
+          522
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          233,
+          155,
+          342,
+          286
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          322,
+          122,
+          463,
+          244
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          433,
+          123,
+          561,
+          234
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          248,
+          383,
+          333,
+          479
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          191,
+          711,
+          260,
+          784
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          375,
+          241,
+          484,
+          340
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          577,
+          245,
+          693,
+          364
+        ],
+        "confidence": "medium"
+      }
+    ]
+  },
+  "PCO_8.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          202,
+          144,
+          383,
+          281
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          259,
+          322,
+          363,
+          426
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          382,
+          317,
+          458,
+          392
+        ],
+        "confidence": "medium"
+      }
+    ]
+  },
+  "PCO_80.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          278,
+          622,
+          335,
+          715
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          319,
+          584,
+          381,
+          678
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          296,
+          706,
+          368,
+          796
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          368,
+          617,
+          439,
+          725
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "PCO_81.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          212,
+          411,
+          276,
+          506
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          188,
+          511,
+          260,
+          608
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          267,
+          411,
+          335,
+          508
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          261,
+          517,
+          332,
+          604
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          181,
+          626,
+          252,
+          707
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          164,
+          715,
+          237,
+          804
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          140,
+          794,
+          219,
+          893
+        ],
+        "confidence": "medium"
+      }
+    ]
+  },
+  "PCO_82.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          201,
+          461,
+          281,
+          523
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          226,
+          465,
+          301,
+          532
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          183,
+          563,
+          269,
+          642
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "PCO_83.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          212,
+          381,
+          290,
+          477
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          257,
+          470,
+          329,
+          584
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          140,
+          271,
+          219,
+          396
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          151,
+          388,
+          219,
+          477
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          180,
+          472,
+          230,
+          563
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          181,
+          555,
+          237,
+          638
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "PCO_84.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          388,
+          64,
+          418,
+          138
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          330,
+          96,
+          367,
+          155
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          438,
+          34,
+          462,
+          99
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          281,
+          157,
+          312,
+          210
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          333,
+          135,
+          377,
+          185
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          378,
+          110,
+          424,
+          169
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          499,
+          35,
+          531,
+          99
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "PCO_85.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          272,
+          439,
+          318,
+          510
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          308,
+          529,
+          351,
+          600
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          336,
+          442,
+          381,
+          552
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          215,
+          597,
+          279,
+          690
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "PCO_86.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          188,
+          281,
+          266,
+          497
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          212,
+          458,
+          273,
+          597
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          206,
+          526,
+          370,
+          775
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "PCO_87.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          188,
+          381,
+          230,
+          439
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          183,
+          442,
+          222,
+          497
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          183,
+          506,
+          218,
+          560
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          116,
+          730,
+          210,
+          835
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "PCO_88.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          181,
+          584,
+          276,
+          686
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          136,
+          688,
+          256,
+          796
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          272,
+          693,
+          381,
+          798
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          326,
+          626,
+          399,
+          715
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          308,
+          321,
+          415,
+          417
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "PCO_89.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          297,
+          228,
+          363,
+          322
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          366,
+          289,
+          500,
+          375
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          438,
+          228,
+          503,
+          297
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          339,
+          153,
+          456,
+          264
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          197,
+          138,
+          300,
+          233
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          250,
+          2,
+          353,
+          100
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          384,
+          2,
+          500,
+          119
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          491,
+          225,
+          550,
+          278
+        ],
+        "confidence": "low"
+      }
+    ]
+  },
+  "PCO_9.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          465,
+          529,
+          584,
+          663
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          587,
+          517,
+          725,
+          667
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          447,
+          622,
+          532,
+          737
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          272,
+          747,
+          362,
+          831
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          486,
+          303,
+          560,
+          396
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          426,
+          308,
+          492,
+          403
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          363,
+          276,
+          442,
+          381
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          308,
+          260,
+          375,
+          345
+        ],
+        "confidence": "medium"
+      }
+    ]
+  },
+  "PCO_90.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          268,
+          771,
+          307,
+          834
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          270,
+          312,
+          322,
+          377
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          289,
+          229,
+          315,
+          278
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          378,
+          642,
+          425,
+          700
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          342,
+          666,
+          383,
+          715
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          285,
+          392,
+          322,
+          458
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          272,
+          471,
+          318,
+          550
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          430,
+          606,
+          472,
+          673
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          322,
+          268,
+          356,
+          326
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          318,
+          500,
+          361,
+          561
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          391,
+          556,
+          430,
+          625
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          448,
+          23,
+          485,
+          69
+        ],
+        "confidence": "low"
+      }
+    ]
+  },
+  "PCO_91.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          210,
+          438,
+          278,
+          506
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          205,
+          500,
+          318,
+          617
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "PCO_92.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          217,
+          155,
+          342,
+          224
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          433,
+          317,
+          500,
+          387
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          383,
+          353,
+          450,
+          448
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          367,
+          588,
+          450,
+          697
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "PCO_93.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          168,
+          149,
+          259,
+          220
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          264,
+          146,
+          399,
+          254
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          265,
+          329,
+          353,
+          400
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "PCO_94.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          278,
+          116,
+          401,
+          266
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          337,
+          283,
+          497,
+          429
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          390,
+          111,
+          563,
+          290
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          468,
+          295,
+          610,
+          442
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          471,
+          93,
+          762,
+          335
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "PCO_95.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          300,
+          342,
+          450,
+          493
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          354,
+          508,
+          500,
+          642
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          217,
+          286,
+          329,
+          408
+        ],
+        "confidence": "medium"
+      },
+      {
+        "box_2d": [
+          242,
+          456,
+          308,
+          528
+        ],
+        "confidence": "medium"
+      }
+    ]
+  },
+  "PCO_96.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          213,
+          228,
+          345,
+          339
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          242,
+          383,
+          342,
+          508
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          363,
+          329,
+          501,
+          499
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          286,
+          472,
+          431,
+          606
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          408,
+          537,
+          518,
+          642
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "PCO_97.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          188,
+          203,
+          273,
+          290
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          201,
+          461,
+          269,
+          574
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "PCO_98.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          215,
+          66,
+          292,
+          140
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          334,
+          52,
+          427,
+          127
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          469,
+          138,
+          555,
+          230
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "PCO_99.jpg": {
+    "follicles": [
+      {
+        "box_2d": [
+          188,
+          114,
+          271,
+          237
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          193,
+          226,
+          311,
+          335
+        ],
+        "confidence": "high"
+      },
+      {
+        "box_2d": [
+          316,
+          172,
+          439,
+          323
+        ],
+        "confidence": "high"
+      }
+    ]
+  }
+}
