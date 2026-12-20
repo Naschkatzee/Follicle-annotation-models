@@ -20,6 +20,8 @@ from evaluation_metrics import (
     measure_gemini_boxes,
     match_regions_by_iou,
     calculate_detection_metrics,
+    match_regions_hungarian,
+    calculate_min_centroid_distance,
 )
 from output_visualization import (
     GEMINI_JSON_PATH,
@@ -60,6 +62,38 @@ def main():
             iou_threshold=0.5,
         )
 
+
+        hungarian_matching = match_regions_hungarian(
+            predicted_regions=gemini_regions,
+            reference_regions=biomedparse_regions,
+            iou_threshold=0.5,
+        )
+
+        greedy_pairs = {
+            (m["pred_region_id"], m["ref_region_id"])
+            for m in matching["matches"]
+        }
+
+        hungarian_pairs = {
+            (m["pred_region_id"], m["ref_region_id"])
+            for m in hungarian_matching["matches"]
+        }
+
+        if greedy_pairs != hungarian_pairs:
+            print(
+                f"Different matched pairs for {case_id}: "
+                f"Greedy={sorted(greedy_pairs)}, "
+                f"Hungarian={sorted(hungarian_pairs)}"
+            )
+
+        min_centroid_distance = calculate_min_centroid_distance(
+            predicted_regions=gemini_regions,
+            reference_regions=biomedparse_regions,
+            image_width=image_width,
+            image_height=image_height,
+        )
+
+
         results.append({
             "case_id": case_id,
             "category": case["category"],
@@ -68,6 +102,7 @@ def main():
             "tp": matching["tp"],
             "fp": matching["fp"],
             "fn": matching["fn"],
+            "min_centroid_distance": min_centroid_distance,
         })
 
     results_df = pd.DataFrame(results)
@@ -95,6 +130,24 @@ def main():
     print(f"F1-score: {metrics['f1']:.4f}")
 
 
+    # Minimum distance between region bounding-box centers.
+    # This is a proximity measure, not a localization error
+    # against clinician-annotated ground truth.
+    distances = results_df["min_centroid_distance"].dropna()
+
+    distance_summary = {
+        "cases_with_distance": int(len(distances)),
+        "cases_without_distance": int(
+            results_df["min_centroid_distance"].isna().sum()
+        ),
+        "mean_min_centroid_distance": float(distances.mean()),
+        "median_min_centroid_distance": float(distances.median()),
+        "min_centroid_distance": float(distances.min()),
+        "max_centroid_distance": float(distances.max()),
+    }
+
+
+
     summary_df = pd.DataFrame([{
         "predicted_model": "Gemini",
         "pseudo_reference": "BiomedParse",
@@ -106,6 +159,7 @@ def main():
         "precision": metrics["precision"],
         "recall": metrics["recall"],
         "f1": metrics["f1"],
+        **distance_summary,
     }])
 
     summary_path = (

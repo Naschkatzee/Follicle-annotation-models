@@ -1,5 +1,15 @@
+# Region matching algorithms:
+# - Greedy matching: iteratively selects the available pair with the
+#   highest IoU, without reconsidering previously selected matches.
+# - Hungarian matching: finds a globally optimal one-to-one assignment
+#   of regions by minimizing a defined cost function (e.g., 1 - IoU).
+#
+# Greedy matching does not guarantee a globally optimal assignment,
+# while Hungarian matching optimizes the total assignment cost.
+
 import numpy as np
 from skimage import measure
+from scipy.optimize import linear_sum_assignment
 
 
 def measure_mask_regions(mask):
@@ -196,6 +206,154 @@ def match_regions_by_iou(
         "fp": len(predicted_regions) - len(matches),
         "fn": len(reference_regions) - len(matches),
     }
+
+
+def match_regions_hungarian(
+    predicted_regions,
+    reference_regions,
+    iou_threshold=0.5
+):
+    """Match regions using Hungarian assignment and bounding-box IoU."""
+
+    if not 0 <= iou_threshold <= 1:
+        raise ValueError("IoU threshold must be between 0 and 1.")
+
+    n_pred = len(predicted_regions)
+    n_ref = len(reference_regions)
+
+    if n_pred == 0 or n_ref == 0:
+        return {
+            "matches": [],
+            "tp": 0,
+            "fp": n_pred,
+            "fn": n_ref,
+        }
+
+    def to_box(region):
+        return (
+            region["bbox_xmin"],
+            region["bbox_ymin"],
+            region["bbox_xmax"],
+            region["bbox_ymax"],
+        )
+
+    # Calculate pairwise bounding-box IoU.
+    iou_matrix = np.zeros((n_pred, n_ref), dtype=float)
+
+    for pred_idx, pred in enumerate(predicted_regions):
+        for ref_idx, ref in enumerate(reference_regions):
+            iou_matrix[pred_idx, ref_idx] = calculate_bbox_iou(
+                to_box(pred),
+                to_box(ref),
+            )
+
+    # Find the one-to-one assignment that maximizes total IoU.
+    pred_indices, ref_indices = linear_sum_assignment(
+        iou_matrix,
+        maximize=True,
+    )
+
+    matches = []
+
+    for pred_idx, ref_idx in zip(pred_indices, ref_indices):
+        iou = iou_matrix[pred_idx, ref_idx]
+
+        if iou >= iou_threshold:
+            matches.append({
+                "pred_region_id": int(pred_idx + 1),
+                "ref_region_id": int(ref_idx + 1),
+                "iou": float(iou),
+            })
+
+    # TP, FP and FN are relative to BiomedParse pseudo-reference.
+    tp = len(matches)
+
+    return {
+        "matches": matches,
+        "tp": tp,
+        "fp": n_pred - tp,
+        "fn": n_ref - tp,
+    }
+
+
+
+def calculate_normalized_centroid_distance(
+    box_a,
+    box_b,
+    image_width,
+    image_height
+):
+    """Calculate centroid distance normalized by image diagonal.
+
+    Boxes use (xmin, ymin, xmax, ymax).
+    Returns a dimensionless distance.
+    """
+
+    if image_width <= 0 or image_height <= 0:
+        raise ValueError("Image dimensions must be positive.")
+
+    def box_center(box):
+        xmin, ymin, xmax, ymax = box
+
+        if xmax <= xmin or ymax <= ymin:
+            raise ValueError("Invalid bounding box coordinates.")
+
+        return (
+            (xmin + xmax) / 2,
+            (ymin + ymax) / 2,
+        )
+
+    center_a = box_center(box_a)
+    center_b = box_center(box_b)
+
+    distance_px = np.hypot(
+        center_a[0] - center_b[0],
+        center_a[1] - center_b[1],
+    )
+
+    image_diagonal = np.hypot(image_width, image_height)
+
+    return float(distance_px / image_diagonal)
+
+
+
+def calculate_min_centroid_distance(
+    predicted_regions,
+    reference_regions,
+    image_width,
+    image_height
+):
+    """Return the minimum normalized distance between region box centers.
+
+    This measures proximity, not one-to-one region matching.
+    Returns None if either region list is empty.
+    """
+
+    if not predicted_regions or not reference_regions:
+        return None
+
+    def to_box(region):
+        return (
+            region["bbox_xmin"],
+            region["bbox_ymin"],
+            region["bbox_xmax"],
+            region["bbox_ymax"],
+        )
+
+    distances = []
+
+    for predicted in predicted_regions:
+        for reference in reference_regions:
+            distance = calculate_normalized_centroid_distance(
+                to_box(predicted),
+                to_box(reference),
+                image_width,
+                image_height,
+            )
+            distances.append(distance)
+
+    return float(min(distances))
+
 
 
 def calculate_detection_metrics(tp, fp, fn):
