@@ -88,29 +88,51 @@ def summarize_manual_review(excel_path, model_name):
     return summary
 
 
-def main():
-    excel_path = (
-        MANUAL_REVIEWS_DIR / "biomedparse_manual_review.xlsx"
-    )
 
-    summary = summarize_manual_review(
-        excel_path=excel_path,
-        model_name="BiomedParse",
-    )
+def main():
+    """Summarize manual reviews for all four models."""
+
+    review_files = {
+        "Gemini": "gemini_manual_review.xlsx",
+        "BiomedParse": "biomedparse_manual_review.xlsx",
+        "nnU-Net": "nnunet_2d_manual_review.xlsx",
+        "CR-Semi": "crsemi_2d_manual_review.xlsx",
+    }
 
     OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
-    output_path = (
-        OUTPUT_DIR / "biomedparse_manual_review_summary.csv"
+    summaries = []
+
+    for model_name, filename in review_files.items():
+        excel_path = MANUAL_REVIEWS_DIR / filename
+
+        summary = summarize_manual_review(
+            excel_path=excel_path,
+            model_name=model_name,
+        )
+
+        summaries.append(summary)
+
+        print(f"{model_name}:")
+        print(f"  Reviewed images: {summary['reviewed_images']}")
+
+        for rating in RATING_ORDER:
+            count = summary[rating.lower()]
+            percentage = summary[f"{rating.lower()}_percent"]
+            print(f"  {rating}: {count} ({percentage:.2f}%)")
+
+        print()
+
+    # Export only aggregated statistics, never modify review Excel files.
+    output_path = OUTPUT_DIR / "manual_reviews_summary.csv"
+
+    pd.DataFrame(summaries).to_csv(
+        output_path,
+        index=False,
     )
 
-    pd.DataFrame([summary]).to_csv(output_path, index=False)
-
-    print("Manual review summary:")
-    for key, value in summary.items():
-        print(f"{key}: {value}")
-
     print("Saved:", output_path)
+
 
 
 if __name__ == "__main__":
