@@ -22,72 +22,108 @@ Therefore, Dice scores reported for nnU-Net and the CR-Semi-derived model repres
 
 ```text
 follicle-annotation-models/
+├── evaluation/
+│   └── manual_reviews/
+│       └── *.xlsx
 ├── external/
 │   └── CR_Semi/
 │       ├── dataop/
 │       ├── models/
 │       ├── trainer/
-│       ├── utils/
-│       └── test_*.py
-│
-├── gemini_outputs/
+│       └── utils/
+├── images/
+│   ├── Dominant_Follicle/
+│   ├── Normal/
+│   └── PCO/
 ├── nnunet_data/
 │   └── Dataset001_Follicles/
 │       ├── imagesTr/
 │       ├── labelsTr/
 │       ├── dataset.json
 │       └── splits_final.json
-│
 ├── notebooks/
+├── outputs/
+│   ├── crsemi/
+│   ├── evaluation/
+│   ├── gemini/
+│   ├── nnunet/
+│   └── visualizations/
 ├── scripts/
 │   ├── biomedparse/
-│   │   └── run_follicle.py
-│   └── prepare_nnunet_dataset.py
-│
-├── results/
+│   ├── gemini/
+│   ├── compile_final_results.py
+│   ├── config.py
+│   ├── evaluate_counts.py
+│   ├── evaluate_gemini_confidence.py
+│   ├── evaluate_segmentation_models.py
+│   ├── evaluate_spatial.py
+│   ├── evaluation_data.py
+│   ├── evaluation_metrics.py
+│   ├── output_visualization.py
+│   ├── predict_crsemi.py
+│   ├── prepare_evaluation.py
+│   ├── prepare_nnunet_dataset.py
+│   └── summarize_manual_reviews.py
+├── .gitignore
 ├── README.md
 └── requirements.txt
+
+The `images/`, `nnunet_data/`, and `outputs/` directories contain datasets or generated experiment artifacts and may not be included in the Git repository. They must be provided or regenerated according to the instructions below.
+
+The completed manual review workbooks are stored separately under `evaluation/manual_reviews/`.
 ```
 
 ## Data
 
-The original ultrasound images are stored outside the Git repository.
-
-Example local structure:
+The original ultrasound images are stored locally under:
 
 ```text
-Annotating Borna dataset/
-├── images/
-├── biomedparse_outputs/
-└── follicle-annotation-models/
+images/
+├── Dominant_Follicle/
+├── Normal/
+└── PCO/
+
+The dataset contains 301 2D ovarian ultrasound images from three categories.
+
+The prepared nnU-Net dataset is stored under:
+nnunet_data/Dataset001_Follicles/
+
+It contains 301 image–pseudo-label pairs. Fold 0 consists of 240 training cases and 61 validation cases, defined in splits_final.json.
+
+The original images and generated datasets may be excluded from Git because of data access restrictions. Reproducing the experiments requires access to the corresponding source images and BiomedParse pseudo-labels.
+
 ```
 
-The dataset contains 301 2D ovarian ultrasound images from three categories:
-
-- PCO
-- Normal
-- Dominant Follicle
 
 ## Environment
 
-Install the main Python dependencies with:
+The project uses Python and PyTorch for model training and inference, and additional scientific Python libraries for evaluation and visualization.
+
+Create and activate a Python virtual environment, then install the project dependencies.
+
+**Windows CMD:**
+
+```cmd
+python -m venv .venv
+.venv\Scripts\activate
+python -m pip install -r requirements.txt
+```
+
+**Linux:**
 
 ```bash
-pip install -r requirements.txt
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
 ```
 
-The minimal requirements are:
+The `requirements.txt` file includes NumPy, Pillow, OpenCV, PyTorch, nnU-Net v2, pandas, scikit-image, matplotlib, SciPy, openpyxl, and tqdm.
 
-```text
-numpy
-Pillow
-opencv-python
-torch
-tqdm
-nnunetv2
-```
+GPU-based training and inference require a compatible CUDA-enabled PyTorch installation.
 
-Some original 3D CR-Semi files depend on additional legacy packages. These are not required for the final 2D CR-Semi-derived pipeline.
+The CR-Semi-derived model additionally requires the source code under `external/CR_Semi/` and an environment compatible with its model implementation. The training and inference environments may require additional setup beyond the main requirements file.
+
+The evaluation scripts can be run on CPU using previously saved model predictions. Retraining the models is not necessary to reproduce the reported evaluation tables.
 
 ## Environment variables
 
@@ -204,6 +240,61 @@ The split is stored in:
 nnunet_data/Dataset001_Follicles/splits_final.json
 ```
 
+### nnU-Net inference
+
+Inference is performed using nnU-Net v2 with the trained 2D model from fold 0 and `checkpoint_best.pth`.
+
+The inference procedure uses the standard `nnUNetv2_predict` command. No custom Python inference script is required.
+
+**Input preparation**
+
+The input directory must contain only the 61 validation images listed in:
+
+```text
+nnunet_data/Dataset001_Follicles/splits_final.json
+```
+
+Input filenames must follow the nnU-Net convention:
+
+```text
+{case_id}_0000.png
+```
+
+The images are taken from `nnunet_data/Dataset001_Follicles/imagesTr/`. Training images must not be included in the inference input directory.
+
+**Prediction**
+
+Set the `nnUNet_results` environment variable to the directory containing the trained nnU-Net model.
+
+Run:
+
+```bash
+nnUNetv2_predict \
+  -i PATH_TO_VALIDATION_INPUT \
+  -o PATH_TO_PREDICTIONS \
+  -d Dataset001_Follicles \
+  -c 2d \
+  -f 0 \
+  -chk checkpoint_best.pth \
+  -device cuda \
+  -npp 1 \
+  -nps 1
+```
+
+Replace `PATH_TO_VALIDATION_INPUT` and `PATH_TO_PREDICTIONS` with the appropriate directories.
+
+The trained model must be available under the nnU-Net results directory in the expected dataset, trainer, configuration, and fold structure.
+
+The final experiment uses the predictions from fold 0 for comparison against BiomedParse pseudo-labels.
+
+The saved validation predictions used for evaluation are located in:
+
+```text
+outputs/nnunet/nnunet_results/Dataset001_Follicles/nnUNetTrainer__nnUNetPlans__2d/fold_0/validation/
+```
+
+The inference step does not need to be repeated when the saved predictions are already available.
+
 ## CR-Semi-derived 2D model
 
 The original CR-Semi repository is a 3D semi-supervised segmentation method.
@@ -254,17 +345,47 @@ The default output location is:
 results/crsemi_2d_fold0_final/
 ```
 
-### Exploratory trainer
+### CR-Semi inference
 
-The older exploratory trainer is:
+Inference is performed using the trained CR-Semi model from fold 0.
+
+The inference script is:
 
 ```text
-external/CR_Semi/trainer/trainer_CRSemi_2D.py
+scripts/predict_crsemi.py
 ```
 
-It uses a random 80/20 split with seed 42.
+The script loads the checkpoint from:
 
-This trainer was used for earlier experiments and should not be used for the final direct comparison with nnU-Net.
+```text
+../results/crsemi_2d_fold0_rerun/checkpoint_best.pth
+```
+
+The checkpoint path is relative to the repository root.
+
+The inference procedure:
+
+1. Loads the trained 2D CR-Semi model.
+2. Reads the 61 validation cases from `splits_final.json`.
+3. Resizes and pads grayscale images to 1024 × 768 (height × width).
+4. Generates binary segmentation masks using the backbone's coarse prediction.
+5. Removes padding and restores the original image dimensions.
+6. Saves the predicted masks as PNG files.
+
+Run from the repository root:
+
+```bash
+python scripts/predict_crsemi.py
+```
+
+Predictions are saved to:
+
+```text
+outputs/crsemi/validation_predictions/
+```
+
+The inference script requires the trained checkpoint, the CR-Semi source code, and the prepared dataset.
+
 
 ## CR-Semi utility tests
 
@@ -287,6 +408,128 @@ Gemini was used for automatic image interpretation and annotation.
 It identified follicle-like regions and generated bounding boxes and structured annotations.
 
 Gemini was included in the final comparison but did not generate pixel-level segmentation masks, so it was evaluated differently from nnU-Net and the CR-Semi-derived segmentation model.
+
+## Automatic evaluation
+
+The evaluation uses the 61 validation cases from fold 0, defined in:
+
+```text
+nnunet_data/Dataset001_Follicles/splits_final.json
+```
+
+BiomedParse masks serve as pseudo-references, not expert-annotated ground truth.
+
+All commands below are executed from the repository root. The scripts use existing annotations and segmentation predictions; they do not train models or perform inference.
+
+### Run evaluation
+
+```bash
+python scripts/prepare_evaluation.py
+python scripts/evaluate_counts.py
+python scripts/evaluate_spatial.py
+python scripts/evaluate_gemini_confidence.py
+python scripts/evaluate_segmentation_models.py
+```
+
+These scripts calculate:
+
+- Follicle count Mean Absolute Error (MAE).
+- Region-level detection precision, recall, and F1 using bounding-box IoU ≥ 0.5.
+- Pixel-wise Dice and IoU for nnU-Net and CR-Semi.
+- Mean Dice and IoU by image category (Dominant Follicle, Normal, PCO).
+- Gemini annotation confidence distributions.
+
+Pixel-wise metrics are not calculated for Gemini because its predictions are bounding boxes rather than segmentation masks.
+
+### Evaluation outputs
+
+The results are saved under:
+
+```text
+outputs/evaluation/
+```
+
+Key files include:
+
+```text
+gemini_biomedparse_counts.csv
+gemini_biomedparse_spatial_summary.csv
+gemini_confidence_summary.csv
+nnunet_biomedparse_metrics.csv
+crsemi_biomedparse_metrics.csv
+segmentation_models_summary.csv
+nnunet_biomedparse_category_metrics.csv
+crsemi_biomedparse_category_metrics.csv
+```
+
+Dice and IoU are computed separately for each validation image and then averaged across images (macro-average).
+
+For empty prediction and reference masks, both Dice and IoU are defined as 1.0.
+
+These metrics measure agreement with BiomedParse pseudo-labels and must not be interpreted as clinical segmentation accuracy.
+
+
+## Manual visual evaluation
+
+A qualitative visual evaluation was conducted on the same 61 validation images for all four annotation methods:
+
+- Gemini
+- BiomedParse
+- nnU-Net
+- CR-Semi
+
+Each image was manually assigned one of four ratings:
+
+- **Good** — good visual annotation quality.
+- **Partial** — partially correct annotation.
+- **Poor** — poor annotation quality.
+- **Unclear** — quality could not be assessed reliably.
+
+The completed review workbooks are stored in:
+
+```text
+evaluation/manual_reviews/
+```
+
+These workbooks contain the original manual ratings and notes. They should not be regenerated or overwritten when reproducing the evaluation summaries.
+
+### Summarize manual ratings
+
+From the repository root, run:
+
+```bash
+python scripts/summarize_manual_reviews.py
+```
+
+This reads the existing completed Excel workbooks and generates:
+
+```text
+outputs/evaluation/manual_reviews_summary.csv
+```
+
+The script verifies that each model has 61 reviewed cases and calculates the number and percentage of images in each rating category.
+
+## Compile final results
+
+After generating the automatic and manual evaluation summaries, run:
+
+```bash
+python scripts/compile_final_results.py
+```
+
+This creates two final tables:
+
+```text
+outputs/evaluation/final_automatic_results.csv
+outputs/evaluation/final_manual_results.csv
+```
+
+`final_automatic_results.csv` contains the count MAE, region-level detection precision, recall and F1, and pixel-wise mean Dice and IoU where applicable.
+
+`final_manual_results.csv` contains the Good, Partial, Poor and Unclear counts and percentages for all four methods.
+
+The compilation script only reads existing evaluation results and does not rerun inference, modify predictions or change the completed manual review workbooks.
+
 
 ## Reproducibility
 

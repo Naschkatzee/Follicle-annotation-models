@@ -41,6 +41,8 @@ def compile_automatic_results():
         "precision": float(gemini["precision"].iloc[0]),
         "recall": float(gemini["recall"].iloc[0]),
         "f1": float(gemini["f1"].iloc[0]),
+        "mean_dice": None,
+        "mean_iou": None,
     }
 
     rows = [gemini_row]
@@ -59,6 +61,8 @@ def compile_automatic_results():
             "precision": result["precision"],
             "recall": result["recall"],
             "f1": result["f1"],
+            "mean_dice": result["mean_dice"],
+            "mean_iou": result["mean_iou"],
         })
 
     result = pd.DataFrame(rows)

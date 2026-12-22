@@ -36,6 +36,39 @@ def load_mask(mask_path):
         return np.asarray(image.convert("L")) > 0
 
 
+def calculate_pixel_metrics(predicted_mask, reference_mask):
+    """Calculate pixel-wise Dice and IoU for binary masks."""
+
+    intersection = np.logical_and(
+        predicted_mask, reference_mask
+    ).sum()
+
+    predicted_pixels = predicted_mask.sum()
+    reference_pixels = reference_mask.sum()
+
+    union = np.logical_or(
+        predicted_mask, reference_mask
+    ).sum()
+
+    if predicted_pixels + reference_pixels == 0:
+        dice = 1.0
+    else:
+        dice = (
+            2.0 * intersection
+            / (predicted_pixels + reference_pixels)
+        )
+
+    if union == 0:
+        iou = 1.0
+    else:
+        iou = intersection / union
+
+    return {
+        "dice": float(dice),
+        "iou": float(iou),
+    }
+
+
 def evaluate_model(model_name, prediction_dir, validation_cases):
     """Calculate region-count and bounding-box detection metrics."""
 
@@ -62,6 +95,11 @@ def evaluate_model(model_name, prediction_dir, validation_cases):
                 f"{predicted_mask.shape} vs {reference_mask.shape}"
             )
 
+        pixel_metrics = calculate_pixel_metrics(
+        predicted_mask,
+        reference_mask,
+        )
+        
         predicted_regions = measure_mask_regions(predicted_mask)
         reference_regions = measure_mask_regions(reference_mask)
 
@@ -92,6 +130,8 @@ def evaluate_model(model_name, prediction_dir, validation_cases):
             "tp": matching["tp"],
             "fp": matching["fp"],
             "fn": matching["fn"],
+            "dice": pixel_metrics["dice"],
+            "iou": pixel_metrics["iou"],
         })
 
     precision, recall, f1 = (None, None, None)
@@ -123,6 +163,8 @@ def evaluate_model(model_name, prediction_dir, validation_cases):
         "precision": precision,
         "recall": recall,
         "f1": f1,
+        "mean_dice": float(np.mean([row["dice"] for row in rows])),
+        "mean_iou": float(np.mean([row["iou"] for row in rows])),
     }
 
     return rows, summary
@@ -148,6 +190,22 @@ def main():
 
         pd.DataFrame(rows).to_csv(per_case_path, index=False)
 
+        category_summary = (
+            pd.DataFrame(rows)
+            .groupby("category", as_index=False)
+            .agg(
+                validation_cases=("case_id", "count"),
+                mean_dice=("dice", "mean"),
+                mean_iou=("iou", "mean"),
+            )
+        )
+
+        category_path = (
+            OUTPUT_DIR / f"{model_name}_biomedparse_category_metrics.csv"
+        )
+
+        category_summary.to_csv(category_path, index=False)
+
         summaries.append(summary)
 
         print(f"\n{model_name}:")
@@ -157,6 +215,8 @@ def main():
         print(f"  Precision: {summary['precision']:.4f}")
         print(f"  Recall: {summary['recall']:.4f}")
         print(f"  F1: {summary['f1']:.4f}")
+        print(f"  Mean Dice: {summary['mean_dice']:.4f}")
+        print(f"  Mean IoU: {summary['mean_iou']:.4f}")
 
     summary_path = (
         OUTPUT_DIR / "segmentation_models_summary.csv"
