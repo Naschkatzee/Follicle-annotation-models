@@ -131,18 +131,23 @@ Several scripts support configurable paths through environment variables.
 
 ### Dataset preparation
 
+The dataset preparation script uses the following default paths relative to the repository root:
+
 ```text
-FOLLICLE_SOURCE_IMAGES
-FOLLICLE_BIOMEDPARSE_OUTPUTS
-FOLLICLE_NNUNET_DATASET_ROOT
+FOLLICLE_SOURCE_IMAGES       → images/
+FOLLICLE_BIOMEDPARSE_OUTPUTS → data/biomedparse_outputs/
+FOLLICLE_NNUNET_DATASET_ROOT → nnunet_data/Dataset001_Follicles/
 ```
 
-Example on Windows:
+If the BiomedParse masks are stored elsewhere, set `FOLLICLE_BIOMEDPARSE_OUTPUTS` to their actual location before running dataset preparation.
 
-```bat
-set FOLLICLE_SOURCE_IMAGES=D:\path\to\images
-set FOLLICLE_BIOMEDPARSE_OUTPUTS=D:\path\to\biomedparse_outputs
+For example, in Windows CMD:
+
+```cmd
+set "FOLLICLE_BIOMEDPARSE_OUTPUTS=D:\path\to\biomedparse_outputs"
 ```
+
+The existing prepared dataset should not be regenerated unless dataset reconstruction is specifically required. Regenerating it may overwrite or change the files used in the reported experiments.
 
 ### CR-Semi-derived training
 
@@ -239,6 +244,38 @@ The split is stored in:
 ```text
 nnunet_data/Dataset001_Follicles/splits_final.json
 ```
+
+### nnU-Net training
+
+The nnU-Net v2 model was trained using the 2D configuration and fold 0 of `Dataset001_Follicles`.
+
+The dataset contains 301 images with BiomedParse pseudo-labels. The predefined fold-0 split consists of 240 training and 61 validation cases.
+
+nnU-Net uses three environment variables:
+
+- `nnUNet_raw` — location of the raw nnU-Net datasets.
+- `nnUNet_preprocessed` — directory for preprocessing outputs.
+- `nnUNet_results` — directory for trained models and checkpoints.
+
+After configuring these directories and placing `Dataset001_Follicles` under `nnUNet_raw`, preprocessing can be performed using:
+
+```bash
+nnUNetv2_plan_and_preprocess -d 1 --verify_dataset_integrity
+```
+
+Train the 2D model on fold 0:
+
+```bash
+nnUNetv2_train 1 2d 0
+```
+
+The predefined `splits_final.json` must be available in the nnU-Net preprocessed dataset directory before training to ensure that the same fold-0 split is used.
+
+The trained model is stored under the configured `nnUNet_results` directory. The best validation checkpoint, `checkpoint_best.pth`, is used for inference.
+
+GPU training requires a compatible CUDA-enabled PyTorch environment.
+
+
 
 ### nnU-Net inference
 
@@ -403,11 +440,93 @@ These scripts use repository-relative dataset paths.
 
 ## Gemini
 
-Gemini was used for automatic image interpretation and annotation.
+Gemini was used to identify and localize follicle-like structures in ovarian ultrasound images.
 
-It identified follicle-like regions and generated bounding boxes and structured annotations.
+Unlike nnU-Net and CR-Semi, Gemini produces bounding-box annotations rather than pixel-level segmentation masks.
 
-Gemini was included in the final comparison but did not generate pixel-level segmentation masks, so it was evaluated differently from nnU-Net and the CR-Semi-derived segmentation model.
+### Annotation script
+
+The annotation script is:
+
+```text
+scripts/gemini/annotate.py
+```
+
+It uses the Google Gen AI Python SDK and a structured JSON response schema.
+
+The default model configured in the script is:
+
+```text
+gemini-3.5-flash-lite
+```
+
+The script generates annotations in the following format:
+
+```json
+{
+  "follicles": [
+    {
+      "box_2d": [120, 250, 350, 480],
+      "confidence": "high"
+    }
+  ]
+}
+```
+
+Bounding-box coordinates are normalized to the range 0–1000 and follow the order `[ymin, xmin, ymax, xmax]`.
+
+Confidence values are `high`, `medium`, or `low`.
+
+### Configuration
+
+The script supports the following environment variables:
+
+| Variable | Purpose |
+|---|---|
+| `FOLLICLE_SOURCE_IMAGES` | Directory containing the original ultrasound images |
+| `FOLLICLE_GEMINI_OUTPUTS` | Directory for generated JSON annotations |
+| `GEMINI_MODEL` | Gemini model identifier |
+| `GEMINI_API_KEY` | API authentication |
+
+Install the Google Gen AI SDK and configure API access before running the script.
+
+Example configuration in Windows CMD, from the repository root:
+
+```cmd
+set "FOLLICLE_SOURCE_IMAGES=images"
+set "FOLLICLE_GEMINI_OUTPUTS=outputs\gemini"
+set "GEMINI_MODEL=gemini-3.5-flash-lite"
+```
+
+The API key must be configured securely in the environment. It must not be committed to the repository.
+
+Run:
+
+```cmd
+python scripts\gemini\annotate.py
+```
+
+The script recursively processes supported images and saves the combined annotations to:
+
+```text
+outputs/gemini/gemini_annotation_all.json
+```
+
+It supports resuming interrupted annotation runs by skipping images already present in the output JSON.
+
+**Important:** Generating new annotations requires API access and may produce different results across runs. Reproducing the reported evaluation metrics does not require rerunning Gemini when the original annotation JSON is available.
+
+### Evaluation
+
+The current evaluation uses the saved annotations in:
+
+```text
+outputs/gemini/gemini_annotation_all.json
+```
+
+Original image filenames are mapped to the corresponding nnU-Net case identifiers before comparing Gemini boxes against BiomedParse pseudo-labels.
+
+Gemini is evaluated using follicle count error, bounding-box detection metrics, confidence distributions, and manual visual ratings.
 
 ## Automatic evaluation
 
